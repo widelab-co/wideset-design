@@ -1,6 +1,6 @@
 # Wideset
 
-This project builds UI with the Wideset design system, version 1.0.0. These rules apply to every UI change. This file is generated and overwritten on update; put your own rules elsewhere.
+This project builds UI with the Wideset design system, version 1.1.0. These rules apply to every UI change. This file is generated and overwritten on update; put your own rules elsewhere.
 
 ## First
 
@@ -66,6 +66,7 @@ Font: the page font is variable Inter, set through `--font-ws-sans`; `wideset in
 - Breadcrumbs: the path to the current page.
 - Pagination: page through a collection; it never slices data.
 - Sidebar: the permanent app navigation that collapses to icons.
+- NavigationBar: the top bar: a handful of page links or the path to the page, with app-wide tools at the end.
 - ProgressStepper: named, ordered steps of a flow.
 - Modal: a blocking dialog for a short decision or small form.
 - StatusModal: a blocking dialog whose message is a status.
@@ -79,7 +80,7 @@ Font: the page font is variable Inter, set through `--font-ws-sans`; `wideset in
 - Avatar: a person, team or the agent orb next to a name.
 - Tag: a static category label; colour is categorical.
 - StatusBadge: a static state label.
-- AppShell: the screen's frame; one `direction` (inset by default, flat, frame, canvas) sets the window, sidebar and page.
+- AppShell: the screen's frame; one `direction` (inset, flat, frame or canvas; the directions pattern says which) sets the window, sidebar and page.
 - Card: a bounded surface for one subject; not clickable, not a page wrapper.
 - Accordion: named sections opened in place.
 - Divider: a horizontal separator, optionally labelled.

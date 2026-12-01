@@ -97,6 +97,8 @@ Sources of truth, in order: Figma → code → specs.
   data.
 - [Sidebar](../good-practices/sidebar.md): the permanent app navigation that collapses to
   icons.
+- [NavigationBar](../good-practices/navigation-bar.md): the top bar: a handful of page links
+  or the path to the page, with app-wide tools at the end.
 - [ProgressStepper](../good-practices/progress-stepper.md): named, ordered steps of a flow.
 
 ### [Overlays](components/overlays/README.md)
@@ -124,8 +126,8 @@ Sources of truth, in order: Figma → code → specs.
 
 ### [Layout](components/layout/README.md)
 
-- [AppShell](../good-practices/app-shell.md): the screen's frame; one `direction` (inset by
-  default, flat, frame, canvas) sets the window, sidebar and page.
+- [AppShell](../good-practices/app-shell.md): the screen's frame; one `direction` (inset, flat,
+  frame or canvas; the directions pattern says which) sets the window, sidebar and page.
 - [Card](../good-practices/card.md): a bounded surface for one subject; not clickable, not a page
   wrapper.
 - [Accordion](../good-practices/accordion.md): named sections opened in place.
@@ -136,7 +138,8 @@ Sources of truth, in order: Figma → code → specs.
 Wideset has no page templates; patterns are compositions of real components with `ws` layout
 classes.
 
-- [App shell](patterns/app-shell.md): `AppShell` with a Sidebar and the one scrolling main area.
+- [App shell](patterns/app-shell.md): `AppShell` with a Sidebar, or a NavigationBar on top, and
+  the one scrolling main area.
 - [Form page](patterns/form-page.md): FormFields, validation, submit and cancel.
 - [List and filters](patterns/list-and-filters.md): search, filters, table, pagination, empty and
   loading.

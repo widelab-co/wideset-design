@@ -36,13 +36,17 @@ CI runs lint, Prettier, typecheck, build, tests and a Storybook build on every P
 ## Workflow
 
 1. Fork the repository and branch from `develop`: `<type>/<description>`, e.g.
-   `fix/select-aria-label`. `type` is `feature`, `fix` or `chore`. Never target `main`.
+   `fix/select-aria-label`. `type` is `feature`, `fix` or `chore`. Never target `main`. Merge
+   `develop` in before you generate or restyle screens: tokens and type scales change there, and
+   screens tuned against an old one have to be migrated afterwards.
 2. If you changed a file that ships (`packages/design-system/src/` or `packages/cli/src/`, minus stories, tests,
    snapshots, Figma specs and docs pages; or `packages/cli/package.json`), add a changeset: `pnpm changeset`. One consumer-facing
    line, correct semver bump. Shipping change with nothing to release: `pnpm changeset --empty`,
    reason in the body. The pre-push hook and CI refuse a branch without one
    ([RELEASING.md](RELEASING.md#when-a-changeset-is-required)).
-3. Run `pnpm typecheck && pnpm test` locally. Pre-commit hooks only format staged files.
+3. Run `pnpm typecheck && pnpm test` locally. The pre-commit hook formats staged files and stops
+   only on an ESLint error it cannot fix; the pre-push hook runs lint, Prettier, tests and the
+   changeset check. A new worktree needs `pnpm install` before its first commit (the hooks need it).
 4. Open the PR against `develop`. Write **Why** in one or two sentences and go through the
    checklist; [CodeRabbit](https://coderabbit.ai) writes the rest of the description and reviews
    the PR within minutes.

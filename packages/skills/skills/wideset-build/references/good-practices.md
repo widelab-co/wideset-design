@@ -58,6 +58,7 @@ One file per component: when to use it, when not, do and don't, and gotchas. Rea
 - [Breadcrumbs](good-practices/breadcrumbs.md): the path to the current page.
 - [Pagination](good-practices/pagination.md): page through a collection; it never slices data.
 - [Sidebar](good-practices/sidebar.md): the permanent app navigation that collapses to icons.
+- [NavigationBar](good-practices/navigation-bar.md): the top bar: a handful of page links or the path to the page, with app-wide tools at the end.
 - [ProgressStepper](good-practices/progress-stepper.md): named, ordered steps of a flow.
 
 ## [Overlays](specs/components/overlays/README.md)
@@ -80,7 +81,7 @@ One file per component: when to use it, when not, do and don't, and gotchas. Rea
 
 ## [Layout](specs/components/layout/README.md)
 
-- [AppShell](good-practices/app-shell.md): the screen's frame; one `direction` (inset by default, flat, frame, canvas) sets the window, sidebar and page.
+- [AppShell](good-practices/app-shell.md): the screen's frame; one `direction` (inset, flat, frame or canvas; the directions pattern says which) sets the window, sidebar and page.
 - [Card](good-practices/card.md): a bounded surface for one subject; not clickable, not a page wrapper.
 - [Accordion](good-practices/accordion.md): named sections opened in place.
 - [Divider](good-practices/divider.md): a horizontal separator, optionally labelled.

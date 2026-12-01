@@ -3,7 +3,7 @@
 exports[`ComboBox > snapshots > should match snapshot for danger variant 1`] = `
 <div>
   <div
-    aria-controls="_r_28_"
+    aria-controls=":id-1:"
     aria-expanded="false"
     aria-haspopup="listbox"
     class="group/select-trigger text-ws-static-strong flex items-center justify-between overflow-hidden text-start whitespace-nowrap outline-hidden data-[placeholder]:text-ws-static-subtle data-[disabled=true]:text-ws-static-subtle data-[disabled=true]:cursor-default data-[disabled=true]:border-ws-dynamic-secondary-disabled data-[disabled=true]:bg-ws-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-ws-dynamic-secondary-disabled data-[disabled=true]:active:border-ws-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-ws-dynamic-secondary-disabled bg-ws-static-highlight-base shadow-ws-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-ws-dynamic-danger-strong-hover active:not-data-[disabled=true]:border-ws-dynamic-danger-strong-pressed focus-visible:not-active:border-ws-dynamic-danger-strong-default focus-visible:not-active:shadow-ws-forms-active-danger typography-label-sm h-ws-forms-md max-h-ws-forms-md rounded-ws-control-lg px-ws-9 border-ws-dynamic-danger-strong-default transition-[border-color,box-shadow,background-color,color] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) cursor-text relative w-[16rem]"
@@ -43,7 +43,7 @@ exports[`ComboBox > snapshots > should match snapshot for danger variant 1`] = `
 exports[`ComboBox > snapshots > should match snapshot for default ComboBox 1`] = `
 <div>
   <div
-    aria-controls="_r_1u_"
+    aria-controls=":id-1:"
     aria-expanded="false"
     aria-haspopup="listbox"
     class="group/select-trigger text-ws-static-strong flex items-center justify-between overflow-hidden text-start whitespace-nowrap outline-hidden data-[placeholder]:text-ws-static-subtle data-[disabled=true]:text-ws-static-subtle data-[disabled=true]:cursor-default data-[disabled=true]:border-ws-dynamic-secondary-disabled data-[disabled=true]:bg-ws-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-ws-dynamic-secondary-disabled data-[disabled=true]:active:border-ws-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-ws-dynamic-secondary-disabled bg-ws-static-highlight-base border-ws-dynamic-secondary-default shadow-ws-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-ws-dynamic-secondary-hover active:not-data-[disabled=true]:border-ws-dynamic-secondary-pressed focus-visible:not-active:border-ws-dynamic-primary-strong-default focus-visible:not-active:shadow-ws-forms-active typography-label-sm h-ws-forms-md max-h-ws-forms-md rounded-ws-control-lg px-ws-9 transition-[border-color,box-shadow,background-color,color] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) cursor-text relative w-[16rem]"
@@ -83,7 +83,7 @@ exports[`ComboBox > snapshots > should match snapshot for default ComboBox 1`] =
 exports[`ComboBox > snapshots > should match snapshot for disabled state 1`] = `
 <div>
   <div
-    aria-controls="_r_2a_"
+    aria-controls=":id-1:"
     aria-expanded="false"
     aria-haspopup="listbox"
     class="group/select-trigger text-ws-static-strong flex cursor-pointer items-center justify-between overflow-hidden text-start whitespace-nowrap outline-hidden data-[placeholder]:text-ws-static-subtle data-[disabled=true]:text-ws-static-subtle data-[disabled=true]:cursor-default data-[disabled=true]:border-ws-dynamic-secondary-disabled data-[disabled=true]:bg-ws-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-ws-dynamic-secondary-disabled data-[disabled=true]:active:border-ws-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-ws-dynamic-secondary-disabled bg-ws-static-highlight-base border-ws-dynamic-secondary-default shadow-ws-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-ws-dynamic-secondary-hover active:not-data-[disabled=true]:border-ws-dynamic-secondary-pressed focus-visible:not-active:border-ws-dynamic-primary-strong-default focus-visible:not-active:shadow-ws-forms-active typography-label-sm h-ws-forms-md max-h-ws-forms-md rounded-ws-control-lg px-ws-9 transition-[border-color,box-shadow,background-color,color] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) relative w-[16rem]"
@@ -140,9 +140,9 @@ exports[`ComboBox > snapshots > should match snapshot for opened dropdown with o
       type="button"
     >
       <input
-        aria-activedescendant="_r_2c_-option-0"
+        aria-activedescendant=":id-1:-option-0"
         aria-autocomplete="list"
-        aria-controls="_r_2c_"
+        aria-controls=":id-1:"
         aria-expanded="true"
         aria-haspopup="listbox"
         class="placeholder:text-ws-static-subtle w-full appearance-none bg-transparent text-inherit outline-hidden data-[disabled=true]:opacity-75 data-[disabled=true]:placeholder-shown:opacity-50 [&::-webkit-search-cancel-button]:appearance-none [&::-webkit-search-decoration]:appearance-none h-auto min-w-0 flex-1 px-0"
@@ -174,22 +174,22 @@ exports[`ComboBox > snapshots > should match snapshot for opened dropdown with o
   </div>
   <div
     data-radix-popper-content-wrapper=""
-    style="position: fixed; left: 0px; top: 0px; transform: translate(0px, 8px); min-width: max-content; --radix-popper-available-width: 0px; --radix-popper-available-height: -8px; --radix-popper-anchor-width: 0px; --radix-popper-anchor-height: 0px; --radix-popper-transform-origin: 0% 0px;"
+    style="position: fixed; left: 0px; top: 0px; transform: translate(0px, 4px); min-width: max-content; --radix-popper-available-width: -20px; --radix-popper-available-height: -14px; --radix-popper-anchor-width: 0px; --radix-popper-anchor-height: 0px; --radix-popper-transform-origin: 0% 0px;"
   >
     <div
-      class="flex flex-col outline-hidden origin-radix-popover transition-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:ws-slide-in-from-top-2 data-[side=left]:slide-in-from-right-ws-2 data-[side=right]:ws-slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-ws-2 ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick) rounded-ws-container-sm z-ws-popout overflow-hidden bg-ws-static-overlay shadow-ws-medium data-[side=bottom]:translate-y-ws-1 data-[side=left]:-translate-x-ws-1 data-[side=right]:translate-x-ws-1 data-[side=top]:-translate-y-ws-1 origin-(--radix-popover-content-transform-origin) max-h-[var(--radix-popover-content-available-height)] w-[var(--radix-popover-trigger-width)] min-w-[var(--radix-popover-trigger-width)]"
+      class="flex flex-col outline-hidden origin-radix-popover transition-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:ws-slide-in-from-top-2 data-[side=left]:slide-in-from-right-ws-2 data-[side=right]:ws-slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-ws-2 ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick) rounded-ws-container-sm z-ws-popout overflow-hidden bg-ws-static-overlay shadow-ws-medium origin-(--radix-popover-content-transform-origin) max-h-[var(--radix-popover-content-available-height)] w-[var(--radix-popover-trigger-width)] min-w-[var(--radix-popover-trigger-width)]"
       data-align="start"
       data-side="bottom"
       data-slot="combo-box-content"
       data-state="open"
-      id="radix-_r_2d_"
+      id="radix-:id-2:"
       role="dialog"
       style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height);"
       tabindex="-1"
     >
       <ul
         class="p-ws-3 ws-scrollbar max-h-[18rem] overflow-y-auto"
-        id="_r_2c_"
+        id=":id-1:"
         role="listbox"
       >
         <li
@@ -197,12 +197,12 @@ exports[`ComboBox > snapshots > should match snapshot for opened dropdown with o
           class="list-none"
           data-highlighted="true"
           data-slot="combo-box-item"
-          id="_r_2c_-option-0"
+          id=":id-1:-option-0"
           role="option"
           tabindex="0"
         >
           <div
-            class="rounded-ws-control-md typography-label-sm gap-ws-5 px-ws-5 py-ws-3 flex cursor-pointer flex-row items-center justify-between focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none hover:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-ws-dynamic-secondary-hover active:not-aria-disabled:bg-ws-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-ws-dynamic-secondary-pressed focus:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-ws-dynamic-secondary-default data-[highlighted]:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover data-[highlighted]:not-aria-disabled:text-ws-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-ws-dynamic-primary-alpha-strong-default aria-disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) min-h-ws-14 bg-ws-dynamic-secondary-alpha-hover text-ws-dynamic-secondary-default"
+            class="rounded-ws-control-md typography-label-sm gap-ws-5 px-ws-5 py-ws-3 flex cursor-pointer flex-row items-center justify-between focus:outline-none group/list-item aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none hover:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-ws-dynamic-secondary-hover active:not-aria-disabled:bg-ws-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-ws-dynamic-secondary-pressed focus:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-ws-dynamic-secondary-default data-[highlighted]:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover data-[highlighted]:not-aria-disabled:text-ws-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-ws-dynamic-primary-alpha-strong-default aria-disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) min-h-ws-14 bg-ws-dynamic-secondary-alpha-hover text-ws-dynamic-secondary-default"
             data-highlighted="true"
             data-slot="list-item"
           >
@@ -228,12 +228,12 @@ exports[`ComboBox > snapshots > should match snapshot for opened dropdown with o
           class="list-none"
           data-highlighted="false"
           data-slot="combo-box-item"
-          id="_r_2c_-option-1"
+          id=":id-1:-option-1"
           role="option"
           tabindex="0"
         >
           <div
-            class="rounded-ws-control-md typography-label-sm gap-ws-5 px-ws-5 py-ws-3 flex cursor-pointer flex-row items-center justify-between focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default hover:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-ws-dynamic-secondary-hover active:not-aria-disabled:bg-ws-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-ws-dynamic-secondary-pressed focus:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-ws-dynamic-secondary-default data-[highlighted]:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover data-[highlighted]:not-aria-disabled:text-ws-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-ws-dynamic-primary-alpha-strong-default aria-disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) min-h-ws-14"
+            class="rounded-ws-control-md typography-label-sm gap-ws-5 px-ws-5 py-ws-3 flex cursor-pointer flex-row items-center justify-between focus:outline-none group/list-item aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default hover:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-ws-dynamic-secondary-hover active:not-aria-disabled:bg-ws-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-ws-dynamic-secondary-pressed focus:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-ws-dynamic-secondary-default data-[highlighted]:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover data-[highlighted]:not-aria-disabled:text-ws-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-ws-dynamic-primary-alpha-strong-default aria-disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) min-h-ws-14"
             data-slot="list-item"
           >
             <div
@@ -258,12 +258,12 @@ exports[`ComboBox > snapshots > should match snapshot for opened dropdown with o
           class="list-none"
           data-highlighted="false"
           data-slot="combo-box-item"
-          id="_r_2c_-option-2"
+          id=":id-1:-option-2"
           role="option"
           tabindex="0"
         >
           <div
-            class="rounded-ws-control-md typography-label-sm gap-ws-5 px-ws-5 py-ws-3 flex cursor-pointer flex-row items-center justify-between focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default hover:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-ws-dynamic-secondary-hover active:not-aria-disabled:bg-ws-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-ws-dynamic-secondary-pressed focus:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-ws-dynamic-secondary-default data-[highlighted]:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover data-[highlighted]:not-aria-disabled:text-ws-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-ws-dynamic-primary-alpha-strong-default aria-disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) min-h-ws-14"
+            class="rounded-ws-control-md typography-label-sm gap-ws-5 px-ws-5 py-ws-3 flex cursor-pointer flex-row items-center justify-between focus:outline-none group/list-item aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default hover:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-ws-dynamic-secondary-hover active:not-aria-disabled:bg-ws-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-ws-dynamic-secondary-pressed focus:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-ws-dynamic-secondary-default data-[highlighted]:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover data-[highlighted]:not-aria-disabled:text-ws-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-ws-dynamic-primary-alpha-strong-default aria-disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) min-h-ws-14"
             data-slot="list-item"
           >
             <div
@@ -290,13 +290,13 @@ exports[`ComboBox > snapshots > should match snapshot for opened dropdown with o
           data-disabled="true"
           data-highlighted="false"
           data-slot="combo-box-item"
-          id="_r_2c_-option-3"
+          id=":id-1:-option-3"
           role="option"
           tabindex="-1"
         >
           <div
             aria-disabled="true"
-            class="rounded-ws-control-md typography-label-sm gap-ws-5 px-ws-5 py-ws-3 flex cursor-pointer flex-row items-center justify-between focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default hover:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-ws-dynamic-secondary-hover active:not-aria-disabled:bg-ws-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-ws-dynamic-secondary-pressed focus:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-ws-dynamic-secondary-default data-[highlighted]:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover data-[highlighted]:not-aria-disabled:text-ws-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-ws-dynamic-primary-alpha-strong-default aria-disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) min-h-ws-14"
+            class="rounded-ws-control-md typography-label-sm gap-ws-5 px-ws-5 py-ws-3 flex cursor-pointer flex-row items-center justify-between focus:outline-none group/list-item aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default hover:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-ws-dynamic-secondary-hover active:not-aria-disabled:bg-ws-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-ws-dynamic-secondary-pressed focus:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-ws-dynamic-secondary-default data-[highlighted]:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover data-[highlighted]:not-aria-disabled:text-ws-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-ws-dynamic-primary-alpha-strong-default aria-disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) min-h-ws-14"
             data-slot="list-item"
           >
             <div
@@ -321,12 +321,12 @@ exports[`ComboBox > snapshots > should match snapshot for opened dropdown with o
           class="list-none"
           data-highlighted="false"
           data-slot="combo-box-item"
-          id="_r_2c_-option-4"
+          id=":id-1:-option-4"
           role="option"
           tabindex="0"
         >
           <div
-            class="rounded-ws-control-md typography-label-sm gap-ws-5 px-ws-5 py-ws-3 flex cursor-pointer flex-row items-center justify-between focus:outline-none aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default hover:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-ws-dynamic-secondary-hover active:not-aria-disabled:bg-ws-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-ws-dynamic-secondary-pressed focus:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-ws-dynamic-secondary-default data-[highlighted]:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover data-[highlighted]:not-aria-disabled:text-ws-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-ws-dynamic-primary-alpha-strong-default aria-disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) min-h-ws-14"
+            class="rounded-ws-control-md typography-label-sm gap-ws-5 px-ws-5 py-ws-3 flex cursor-pointer flex-row items-center justify-between focus:outline-none group/list-item aria-disabled:cursor-default aria-disabled:bg-none aria-disabled:select-none bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default hover:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover hover:not-aria-disabled:text-ws-dynamic-secondary-hover active:not-aria-disabled:bg-ws-dynamic-secondary-alpha-pressed active:not-aria-disabled:text-ws-dynamic-secondary-pressed focus:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover focus:not-aria-disabled:text-ws-dynamic-secondary-default data-[highlighted]:not-aria-disabled:bg-ws-dynamic-secondary-alpha-hover data-[highlighted]:not-aria-disabled:text-ws-dynamic-secondary-default data-[state=checked]:not-aria-disabled:bg-ws-dynamic-primary-alpha-strong-default aria-disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) min-h-ws-14"
             data-slot="list-item"
           >
             <div
@@ -360,7 +360,7 @@ exports[`ComboBox > snapshots > should match snapshot for opened dropdown with o
 exports[`ComboBox > snapshots > should match snapshot for size="lg" 1`] = `
 <div>
   <div
-    aria-controls="_r_26_"
+    aria-controls=":id-1:"
     aria-expanded="false"
     aria-haspopup="listbox"
     class="group/select-trigger text-ws-static-strong flex items-center justify-between overflow-hidden text-start whitespace-nowrap outline-hidden data-[placeholder]:text-ws-static-subtle data-[disabled=true]:text-ws-static-subtle data-[disabled=true]:cursor-default data-[disabled=true]:border-ws-dynamic-secondary-disabled data-[disabled=true]:bg-ws-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-ws-dynamic-secondary-disabled data-[disabled=true]:active:border-ws-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-ws-dynamic-secondary-disabled bg-ws-static-highlight-base border-ws-dynamic-secondary-default shadow-ws-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-ws-dynamic-secondary-hover active:not-data-[disabled=true]:border-ws-dynamic-secondary-pressed focus-visible:not-active:border-ws-dynamic-primary-strong-default focus-visible:not-active:shadow-ws-forms-active typography-label-md h-ws-forms-lg max-h-ws-forms-lg rounded-ws-control-xl px-ws-9 transition-[border-color,box-shadow,background-color,color] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) cursor-text relative w-[16rem]"
@@ -397,10 +397,72 @@ exports[`ComboBox > snapshots > should match snapshot for size="lg" 1`] = `
 </div>
 `;
 
+exports[`ComboBox > snapshots > should match snapshot for size="lg" with a clear button and a value 1`] = `
+<div>
+  <div
+    aria-controls=":id-1:"
+    aria-expanded="false"
+    aria-haspopup="listbox"
+    class="group/select-trigger text-ws-static-strong flex items-center justify-between overflow-hidden text-start whitespace-nowrap outline-hidden data-[placeholder]:text-ws-static-subtle data-[disabled=true]:text-ws-static-subtle data-[disabled=true]:cursor-default data-[disabled=true]:border-ws-dynamic-secondary-disabled data-[disabled=true]:bg-ws-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-ws-dynamic-secondary-disabled data-[disabled=true]:active:border-ws-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-ws-dynamic-secondary-disabled bg-ws-static-highlight-base border-ws-dynamic-secondary-default shadow-ws-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-ws-dynamic-secondary-hover active:not-data-[disabled=true]:border-ws-dynamic-secondary-pressed focus-visible:not-active:border-ws-dynamic-primary-strong-default focus-visible:not-active:shadow-ws-forms-active typography-label-md h-ws-forms-lg max-h-ws-forms-lg rounded-ws-control-xl px-ws-9 transition-[border-color,box-shadow,background-color,color] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) cursor-text relative w-[16rem]"
+    data-slot="combo-box-trigger"
+    data-state="closed"
+    role="combobox"
+    tabindex="0"
+    type="button"
+  >
+    <span
+      class="min-w-0 flex-1 truncate"
+    >
+      Poland
+    </span>
+    <button
+      aria-label="Clear selection"
+      class="whitespace-nowrap box-border inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-ws-3 bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:bg-ws-dynamic-secondary-alpha-hover hover:text-ws-dynamic-secondary-hover active:bg-ws-dynamic-secondary-alpha-pressed active:text-ws-dynamic-secondary-pressed disabled:text-ws-dynamic-secondary-disabled disabled:bg-none transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small) ml-ws-3 relative shrink-0 rounded-full p-0 size-ws-14 mr-ws-3"
+      data-slot="icon-button"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="remixicon shrink-0 p-0 size-ws-11"
+        data-slot="button-icon"
+        fill="currentColor"
+        focusable="false"
+        height="24"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z"
+        />
+      </svg>
+    </button>
+    <div
+      class="flex h-full shrink-0 items-center justify-center -mr-ws-9 w-ws-18 border-ws-static-base border-l cursor-pointer"
+    >
+      <svg
+        aria-hidden="true"
+        class="remixicon text-ws-dynamic-secondary-default data-[disabled=true]:text-ws-dynamic-secondary-disabled shrink-0 size-ws-11"
+        fill="currentColor"
+        focusable="false"
+        height="24"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"
+        />
+      </svg>
+    </div>
+  </div>
+</div>
+`;
+
 exports[`ComboBox > snapshots > should match snapshot for size="md" 1`] = `
 <div>
   <div
-    aria-controls="_r_24_"
+    aria-controls=":id-1:"
     aria-expanded="false"
     aria-haspopup="listbox"
     class="group/select-trigger text-ws-static-strong flex items-center justify-between overflow-hidden text-start whitespace-nowrap outline-hidden data-[placeholder]:text-ws-static-subtle data-[disabled=true]:text-ws-static-subtle data-[disabled=true]:cursor-default data-[disabled=true]:border-ws-dynamic-secondary-disabled data-[disabled=true]:bg-ws-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-ws-dynamic-secondary-disabled data-[disabled=true]:active:border-ws-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-ws-dynamic-secondary-disabled bg-ws-static-highlight-base border-ws-dynamic-secondary-default shadow-ws-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-ws-dynamic-secondary-hover active:not-data-[disabled=true]:border-ws-dynamic-secondary-pressed focus-visible:not-active:border-ws-dynamic-primary-strong-default focus-visible:not-active:shadow-ws-forms-active typography-label-sm h-ws-forms-md max-h-ws-forms-md rounded-ws-control-lg px-ws-9 transition-[border-color,box-shadow,background-color,color] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) cursor-text relative w-[16rem]"
@@ -437,10 +499,72 @@ exports[`ComboBox > snapshots > should match snapshot for size="md" 1`] = `
 </div>
 `;
 
+exports[`ComboBox > snapshots > should match snapshot for size="md" with a clear button and a value 1`] = `
+<div>
+  <div
+    aria-controls=":id-1:"
+    aria-expanded="false"
+    aria-haspopup="listbox"
+    class="group/select-trigger text-ws-static-strong flex items-center justify-between overflow-hidden text-start whitespace-nowrap outline-hidden data-[placeholder]:text-ws-static-subtle data-[disabled=true]:text-ws-static-subtle data-[disabled=true]:cursor-default data-[disabled=true]:border-ws-dynamic-secondary-disabled data-[disabled=true]:bg-ws-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-ws-dynamic-secondary-disabled data-[disabled=true]:active:border-ws-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-ws-dynamic-secondary-disabled bg-ws-static-highlight-base border-ws-dynamic-secondary-default shadow-ws-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-ws-dynamic-secondary-hover active:not-data-[disabled=true]:border-ws-dynamic-secondary-pressed focus-visible:not-active:border-ws-dynamic-primary-strong-default focus-visible:not-active:shadow-ws-forms-active typography-label-sm h-ws-forms-md max-h-ws-forms-md rounded-ws-control-lg px-ws-9 transition-[border-color,box-shadow,background-color,color] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) cursor-text relative w-[16rem]"
+    data-slot="combo-box-trigger"
+    data-state="closed"
+    role="combobox"
+    tabindex="0"
+    type="button"
+  >
+    <span
+      class="min-w-0 flex-1 truncate"
+    >
+      Poland
+    </span>
+    <button
+      aria-label="Clear selection"
+      class="whitespace-nowrap box-border inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-ws-3 bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:bg-ws-dynamic-secondary-alpha-hover hover:text-ws-dynamic-secondary-hover active:bg-ws-dynamic-secondary-alpha-pressed active:text-ws-dynamic-secondary-pressed disabled:text-ws-dynamic-secondary-disabled disabled:bg-none transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small) ml-ws-3 relative shrink-0 rounded-full p-0 size-ws-13 mr-ws-3"
+      data-slot="icon-button"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="remixicon shrink-0 p-0 size-ws-9"
+        data-slot="button-icon"
+        fill="currentColor"
+        focusable="false"
+        height="24"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z"
+        />
+      </svg>
+    </button>
+    <div
+      class="flex h-full shrink-0 items-center justify-center -mr-ws-9 w-ws-16 border-ws-static-base border-l cursor-pointer"
+    >
+      <svg
+        aria-hidden="true"
+        class="remixicon text-ws-dynamic-secondary-default data-[disabled=true]:text-ws-dynamic-secondary-disabled shrink-0 size-ws-9"
+        fill="currentColor"
+        focusable="false"
+        height="24"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"
+        />
+      </svg>
+    </div>
+  </div>
+</div>
+`;
+
 exports[`ComboBox > snapshots > should match snapshot for size="sm" 1`] = `
 <div>
   <div
-    aria-controls="_r_22_"
+    aria-controls=":id-1:"
     aria-expanded="false"
     aria-haspopup="listbox"
     class="group/select-trigger text-ws-static-strong flex items-center justify-between overflow-hidden text-start whitespace-nowrap outline-hidden data-[placeholder]:text-ws-static-subtle data-[disabled=true]:text-ws-static-subtle data-[disabled=true]:cursor-default data-[disabled=true]:border-ws-dynamic-secondary-disabled data-[disabled=true]:bg-ws-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-ws-dynamic-secondary-disabled data-[disabled=true]:active:border-ws-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-ws-dynamic-secondary-disabled bg-ws-static-highlight-base border-ws-dynamic-secondary-default shadow-ws-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-ws-dynamic-secondary-hover active:not-data-[disabled=true]:border-ws-dynamic-secondary-pressed focus-visible:not-active:border-ws-dynamic-primary-strong-default focus-visible:not-active:shadow-ws-forms-active typography-label-sm h-ws-forms-sm max-h-ws-forms-sm rounded-ws-control-lg px-ws-7 transition-[border-color,box-shadow,background-color,color] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) cursor-text relative w-[16rem]"
@@ -477,10 +601,72 @@ exports[`ComboBox > snapshots > should match snapshot for size="sm" 1`] = `
 </div>
 `;
 
+exports[`ComboBox > snapshots > should match snapshot for size="sm" with a clear button and a value 1`] = `
+<div>
+  <div
+    aria-controls=":id-1:"
+    aria-expanded="false"
+    aria-haspopup="listbox"
+    class="group/select-trigger text-ws-static-strong flex items-center justify-between overflow-hidden text-start whitespace-nowrap outline-hidden data-[placeholder]:text-ws-static-subtle data-[disabled=true]:text-ws-static-subtle data-[disabled=true]:cursor-default data-[disabled=true]:border-ws-dynamic-secondary-disabled data-[disabled=true]:bg-ws-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-ws-dynamic-secondary-disabled data-[disabled=true]:active:border-ws-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-ws-dynamic-secondary-disabled bg-ws-static-highlight-base border-ws-dynamic-secondary-default shadow-ws-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-ws-dynamic-secondary-hover active:not-data-[disabled=true]:border-ws-dynamic-secondary-pressed focus-visible:not-active:border-ws-dynamic-primary-strong-default focus-visible:not-active:shadow-ws-forms-active typography-label-sm h-ws-forms-sm max-h-ws-forms-sm rounded-ws-control-lg px-ws-7 transition-[border-color,box-shadow,background-color,color] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) cursor-text relative w-[16rem]"
+    data-slot="combo-box-trigger"
+    data-state="closed"
+    role="combobox"
+    tabindex="0"
+    type="button"
+  >
+    <span
+      class="min-w-0 flex-1 truncate"
+    >
+      Poland
+    </span>
+    <button
+      aria-label="Clear selection"
+      class="whitespace-nowrap box-border inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm gap-ws-3 bg-ws-dynamic-secondary-alpha-default text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:bg-ws-dynamic-secondary-alpha-hover hover:text-ws-dynamic-secondary-hover active:bg-ws-dynamic-secondary-alpha-pressed active:text-ws-dynamic-secondary-pressed disabled:text-ws-dynamic-secondary-disabled disabled:bg-none transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small) ml-ws-3 relative shrink-0 rounded-full p-0 size-ws-11 mr-ws-2"
+      data-slot="icon-button"
+      type="button"
+    >
+      <svg
+        aria-hidden="true"
+        class="remixicon shrink-0 p-0 size-ws-9"
+        data-slot="button-icon"
+        fill="currentColor"
+        focusable="false"
+        height="24"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M11.9997 10.5865L16.9495 5.63672L18.3637 7.05093L13.4139 12.0007L18.3637 16.9504L16.9495 18.3646L11.9997 13.4149L7.04996 18.3646L5.63574 16.9504L10.5855 12.0007L5.63574 7.05093L7.04996 5.63672L11.9997 10.5865Z"
+        />
+      </svg>
+    </button>
+    <div
+      class="flex h-full shrink-0 items-center justify-center -mr-ws-7 w-ws-14 border-ws-static-base border-l cursor-pointer"
+    >
+      <svg
+        aria-hidden="true"
+        class="remixicon text-ws-dynamic-secondary-default data-[disabled=true]:text-ws-dynamic-secondary-disabled shrink-0 size-ws-8"
+        fill="currentColor"
+        focusable="false"
+        height="24"
+        viewBox="0 0 24 24"
+        width="24"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M11.9999 13.1714L16.9497 8.22168L18.3639 9.63589L11.9999 15.9999L5.63599 9.63589L7.0502 8.22168L11.9999 13.1714Z"
+        />
+      </svg>
+    </div>
+  </div>
+</div>
+`;
+
 exports[`ComboBox > snapshots > should match snapshot with prefix icon 1`] = `
 <div>
   <div
-    aria-controls="_r_20_"
+    aria-controls=":id-1:"
     aria-expanded="false"
     aria-haspopup="listbox"
     class="group/select-trigger text-ws-static-strong flex items-center justify-between overflow-hidden text-start whitespace-nowrap outline-hidden data-[placeholder]:text-ws-static-subtle data-[disabled=true]:text-ws-static-subtle data-[disabled=true]:cursor-default data-[disabled=true]:border-ws-dynamic-secondary-disabled data-[disabled=true]:bg-ws-static-alpha-subtle data-[disabled=true]:hover:not-focus-visible:border-ws-dynamic-secondary-disabled data-[disabled=true]:active:border-ws-dynamic-secondary-disabled data-[disabled=true]:focus-visible:not-active:border-ws-dynamic-secondary-disabled bg-ws-static-highlight-base border-ws-dynamic-secondary-default shadow-ws-forms-base border hover:not-focus-visible:not-data-[disabled=true]:border-ws-dynamic-secondary-hover active:not-data-[disabled=true]:border-ws-dynamic-secondary-pressed focus-visible:not-active:border-ws-dynamic-primary-strong-default focus-visible:not-active:shadow-ws-forms-active typography-label-sm h-ws-forms-md max-h-ws-forms-md rounded-ws-control-lg px-ws-9 transition-[border-color,box-shadow,background-color,color] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) cursor-text pl-0 relative w-[16rem]"

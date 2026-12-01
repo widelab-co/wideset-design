@@ -1,6 +1,14 @@
 import '@testing-library/jest-dom';
 
-import { vi } from 'vitest';
+import { configure } from '@testing-library/react';
+import { expect, vi } from 'vitest';
+
+import { stableIdSerializer } from './__tests__/helpers/stable-id-serializer';
+
+expect.addSnapshotSerializer(stableIdSerializer);
+
+// Render in StrictMode, as apps do in development, so stale state and leaky effects fail here.
+configure({ reactStrictMode: true });
 
 // Mock scrollIntoView for jsdom (used by Radix primitives)
 Element.prototype.scrollIntoView = vi.fn();

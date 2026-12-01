@@ -119,7 +119,7 @@ export type MultiSelectValueProps = {
   }[];
   /** Size inherited from the parent MultiSelect. */
   size: MultiSelectProps['size'];
-  /** Whether the clear button is currently visible, used to add right padding to avoid overlap. */
+  /** Whether a clear button sits over the value. For custom compositions that place their own clear button there; `MultiSelect` does not set it. */
   hasClearButton?: boolean;
   /** Label used in the aggregated summary text. */
   multiValuesLabel?: string;

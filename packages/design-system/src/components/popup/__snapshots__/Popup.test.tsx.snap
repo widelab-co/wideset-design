@@ -9,7 +9,7 @@ exports[`Popup Snapshots > matches snapshot for default popup 1`] = `
   />
   <div>
     <button
-      aria-controls="radix-_r_a_"
+      aria-controls="radix-:id-1:"
       aria-expanded="true"
       aria-haspopup="dialog"
       data-radix-popper-align="start"
@@ -26,13 +26,13 @@ exports[`Popup Snapshots > matches snapshot for default popup 1`] = `
     style="position: fixed; left: 0px; top: 0px; transform: translate(0, -200%); min-width: max-content;"
   >
     <div
-      aria-labelledby="_r_b_"
+      aria-labelledby=":id-2:"
       class="rounded-ws-container-lg flex w-[492px] flex-col bg-ws-static-overlay shadow-ws-high z-ws-popout outline-hidden origin-radix-popover transition-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:ws-slide-in-from-top-2 data-[side=left]:slide-in-from-right-ws-2 data-[side=right]:ws-slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-ws-2 ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
       data-align="start"
       data-side="bottom"
       data-slot="popup-container"
       data-state="open"
-      id="radix-_r_a_"
+      id="radix-:id-1:"
       role="dialog"
       style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height); animation: none;"
       tabindex="-1"
@@ -44,7 +44,7 @@ exports[`Popup Snapshots > matches snapshot for default popup 1`] = `
         <h2
           class="text-ws-static-strong typography-subtitle-sm"
           data-slot="popup-title"
-          id="_r_b_"
+          id=":id-2:"
         >
           Snapshot Title
         </h2>
@@ -81,7 +81,7 @@ exports[`Popup Snapshots > matches snapshot for default popup 1`] = `
         data-slot="popup-footer"
       >
         <button
-          class="w-fit whitespace-nowrap box-border relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm h-ws-forms-md gap-ws-3 rounded-ws-control-lg px-ws-7 bg-ws-dynamic-primary-default shadow-ws-controls-control text-ws-dynamic-on-primary-default outline-ws-dynamic-primary-strong-default hover:bg-ws-dynamic-primary-hover active:bg-ws-dynamic-primary-pressed disabled:bg-ws-dynamic-primary-disabled disabled:text-ws-dynamic-on-primary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small)"
+          class="w-fit whitespace-nowrap box-border relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm h-ws-forms-md gap-ws-3 rounded-ws-control-lg px-ws-7 bg-ws-dynamic-primary-default shadow-ws-controls-control text-ws-dynamic-on-primary-default outline-ws-dynamic-primary-strong-default hover:bg-ws-dynamic-primary-hover active:bg-ws-dynamic-primary-pressed disabled:bg-ws-dynamic-primary-disabled disabled:text-ws-dynamic-on-primary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small)"
           data-slot="button"
           type="button"
         >
@@ -92,7 +92,7 @@ exports[`Popup Snapshots > matches snapshot for default popup 1`] = `
           </span>
         </button>
         <button
-          class="w-fit whitespace-nowrap box-border relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default border typography-label-strong-sm h-ws-forms-md gap-ws-3 rounded-ws-control-lg px-ws-7 border-ws-dynamic-secondary-default shadow-ws-controls-control bg-ws-static-highlight-subtle text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:border-ws-dynamic-secondary-hover hover:text-ws-dynamic-secondary-hover active:border-ws-dynamic-secondary-pressed active:text-ws-dynamic-secondary-pressed disabled:border-ws-dynamic-secondary-disabled disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small)"
+          class="w-fit whitespace-nowrap box-border relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default border typography-label-strong-sm h-ws-forms-md gap-ws-3 rounded-ws-control-lg px-ws-7 border-ws-dynamic-secondary-default shadow-ws-controls-control bg-ws-static-highlight-subtle text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:border-ws-dynamic-secondary-hover hover:text-ws-dynamic-secondary-hover active:border-ws-dynamic-secondary-pressed active:text-ws-dynamic-secondary-pressed disabled:border-ws-dynamic-secondary-disabled disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small)"
           data-slot="popup-close"
           type="button"
         >
@@ -122,7 +122,7 @@ exports[`Popup Snapshots > matches snapshot for persistent popup 1`] = `
   />
   <div>
     <button
-      aria-controls="radix-_r_f_"
+      aria-controls="radix-:id-1:"
       aria-expanded="true"
       aria-haspopup="dialog"
       data-radix-popper-align="start"
@@ -139,13 +139,13 @@ exports[`Popup Snapshots > matches snapshot for persistent popup 1`] = `
     style="position: fixed; left: 0px; top: 0px; transform: translate(0, -200%); min-width: max-content;"
   >
     <div
-      aria-labelledby="_r_g_"
+      aria-labelledby=":id-2:"
       class="rounded-ws-container-lg flex w-[492px] flex-col bg-ws-static-overlay shadow-ws-high z-ws-popout outline-hidden origin-radix-popover transition-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:ws-slide-in-from-top-2 data-[side=left]:slide-in-from-right-ws-2 data-[side=right]:ws-slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-ws-2 ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
       data-align="start"
       data-side="bottom"
       data-slot="popup-container"
       data-state="open"
-      id="radix-_r_f_"
+      id="radix-:id-1:"
       role="dialog"
       style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height); animation: none;"
       tabindex="-1"
@@ -157,7 +157,7 @@ exports[`Popup Snapshots > matches snapshot for persistent popup 1`] = `
         <h2
           class="text-ws-static-strong typography-subtitle-sm"
           data-slot="popup-title"
-          id="_r_g_"
+          id=":id-2:"
         >
           Persistent Popup
         </h2>
@@ -208,7 +208,7 @@ exports[`Popup Snapshots > matches snapshot for popup with description 1`] = `
   />
   <div>
     <button
-      aria-controls="radix-_r_c_"
+      aria-controls="radix-:id-1:"
       aria-expanded="true"
       aria-haspopup="dialog"
       data-radix-popper-align="start"
@@ -225,14 +225,14 @@ exports[`Popup Snapshots > matches snapshot for popup with description 1`] = `
     style="position: fixed; left: 0px; top: 0px; transform: translate(0, -200%); min-width: max-content;"
   >
     <div
-      aria-describedby="_r_e_"
-      aria-labelledby="_r_d_"
+      aria-describedby=":id-3:"
+      aria-labelledby=":id-2:"
       class="rounded-ws-container-lg flex w-[492px] flex-col bg-ws-static-overlay shadow-ws-high z-ws-popout outline-hidden origin-radix-popover transition-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:ws-slide-in-from-top-2 data-[side=left]:slide-in-from-right-ws-2 data-[side=right]:ws-slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-ws-2 ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
       data-align="start"
       data-side="bottom"
       data-slot="popup-container"
       data-state="open"
-      id="radix-_r_c_"
+      id="radix-:id-1:"
       role="dialog"
       style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height); animation: none;"
       tabindex="-1"
@@ -244,7 +244,7 @@ exports[`Popup Snapshots > matches snapshot for popup with description 1`] = `
         <h2
           class="text-ws-static-strong typography-subtitle-sm"
           data-slot="popup-title"
-          id="_r_d_"
+          id=":id-2:"
         >
           Popup Title
         </h2>
@@ -274,7 +274,7 @@ exports[`Popup Snapshots > matches snapshot for popup with description 1`] = `
               <p
                 class="text-ws-static-subtle typography-body-md"
                 data-slot="popup-description"
-                id="_r_e_"
+                id=":id-3:"
               >
                 Snapshot Description
               </p>
@@ -287,7 +287,7 @@ exports[`Popup Snapshots > matches snapshot for popup with description 1`] = `
         data-slot="popup-footer"
       >
         <button
-          class="w-fit whitespace-nowrap box-border relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm h-ws-forms-md gap-ws-3 rounded-ws-control-lg px-ws-7 bg-ws-dynamic-primary-default shadow-ws-controls-control text-ws-dynamic-on-primary-default outline-ws-dynamic-primary-strong-default hover:bg-ws-dynamic-primary-hover active:bg-ws-dynamic-primary-pressed disabled:bg-ws-dynamic-primary-disabled disabled:text-ws-dynamic-on-primary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small)"
+          class="w-fit whitespace-nowrap box-border relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm h-ws-forms-md gap-ws-3 rounded-ws-control-lg px-ws-7 bg-ws-dynamic-primary-default shadow-ws-controls-control text-ws-dynamic-on-primary-default outline-ws-dynamic-primary-strong-default hover:bg-ws-dynamic-primary-hover active:bg-ws-dynamic-primary-pressed disabled:bg-ws-dynamic-primary-disabled disabled:text-ws-dynamic-on-primary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small)"
           data-slot="button"
           type="button"
         >
@@ -317,7 +317,7 @@ exports[`Popup Snapshots > matches snapshot for popup with footer 1`] = `
   />
   <div>
     <button
-      aria-controls="radix-_r_j_"
+      aria-controls="radix-:id-1:"
       aria-expanded="true"
       aria-haspopup="dialog"
       data-radix-popper-align="start"
@@ -334,13 +334,13 @@ exports[`Popup Snapshots > matches snapshot for popup with footer 1`] = `
     style="position: fixed; left: 0px; top: 0px; transform: translate(0, -200%); min-width: max-content;"
   >
     <div
-      aria-labelledby="_r_k_"
+      aria-labelledby=":id-2:"
       class="rounded-ws-container-lg flex w-[492px] flex-col bg-ws-static-overlay shadow-ws-high z-ws-popout outline-hidden origin-radix-popover transition-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:ws-slide-in-from-top-2 data-[side=left]:slide-in-from-right-ws-2 data-[side=right]:ws-slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-ws-2 ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
       data-align="start"
       data-side="bottom"
       data-slot="popup-container"
       data-state="open"
-      id="radix-_r_j_"
+      id="radix-:id-1:"
       role="dialog"
       style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height); animation: none;"
       tabindex="-1"
@@ -352,7 +352,7 @@ exports[`Popup Snapshots > matches snapshot for popup with footer 1`] = `
         <h2
           class="text-ws-static-strong typography-subtitle-sm"
           data-slot="popup-title"
-          id="_r_k_"
+          id=":id-2:"
         >
           With Footer
         </h2>
@@ -389,7 +389,7 @@ exports[`Popup Snapshots > matches snapshot for popup with footer 1`] = `
         data-slot="popup-footer"
       >
         <button
-          class="w-fit whitespace-nowrap box-border relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm h-ws-forms-md gap-ws-3 rounded-ws-control-lg px-ws-7 bg-ws-dynamic-primary-default shadow-ws-controls-control text-ws-dynamic-on-primary-default outline-ws-dynamic-primary-strong-default hover:bg-ws-dynamic-primary-hover active:bg-ws-dynamic-primary-pressed disabled:bg-ws-dynamic-primary-disabled disabled:text-ws-dynamic-on-primary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small)"
+          class="w-fit whitespace-nowrap box-border relative inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default typography-label-strong-sm h-ws-forms-md gap-ws-3 rounded-ws-control-lg px-ws-7 bg-ws-dynamic-primary-default shadow-ws-controls-control text-ws-dynamic-on-primary-default outline-ws-dynamic-primary-strong-default hover:bg-ws-dynamic-primary-hover active:bg-ws-dynamic-primary-pressed disabled:bg-ws-dynamic-primary-disabled disabled:text-ws-dynamic-on-primary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small)"
           data-slot="button"
           type="button"
         >
@@ -419,7 +419,7 @@ exports[`Popup Snapshots > matches snapshot for popup with header only 1`] = `
   />
   <div>
     <button
-      aria-controls="radix-_r_h_"
+      aria-controls="radix-:id-1:"
       aria-expanded="true"
       aria-haspopup="dialog"
       data-radix-popper-align="start"
@@ -436,13 +436,13 @@ exports[`Popup Snapshots > matches snapshot for popup with header only 1`] = `
     style="position: fixed; left: 0px; top: 0px; transform: translate(0, -200%); min-width: max-content;"
   >
     <div
-      aria-labelledby="_r_i_"
+      aria-labelledby=":id-2:"
       class="rounded-ws-container-lg flex w-[492px] flex-col bg-ws-static-overlay shadow-ws-high z-ws-popout outline-hidden origin-radix-popover transition-none data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:ws-slide-in-from-top-2 data-[side=left]:slide-in-from-right-ws-2 data-[side=right]:ws-slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-ws-2 ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
       data-align="start"
       data-side="bottom"
       data-slot="popup-container"
       data-state="open"
-      id="radix-_r_h_"
+      id="radix-:id-1:"
       role="dialog"
       style="--radix-popover-content-transform-origin: var(--radix-popper-transform-origin); --radix-popover-content-available-width: var(--radix-popper-available-width); --radix-popover-content-available-height: var(--radix-popper-available-height); --radix-popover-trigger-width: var(--radix-popper-anchor-width); --radix-popover-trigger-height: var(--radix-popper-anchor-height); animation: none;"
       tabindex="-1"
@@ -454,7 +454,7 @@ exports[`Popup Snapshots > matches snapshot for popup with header only 1`] = `
         <h2
           class="text-ws-static-strong typography-subtitle-sm"
           data-slot="popup-title"
-          id="_r_i_"
+          id=":id-2:"
         >
           Header Only
         </h2>

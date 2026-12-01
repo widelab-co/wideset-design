@@ -25,12 +25,12 @@ exports[`StatusModal snapshots > matches snapshot for default status modal 1`] =
     style="pointer-events: auto;"
   />
   <div
-    aria-describedby="radix-_r_h_"
-    aria-labelledby="radix-_r_g_"
-    class="bg-ws-static-overlay rounded-ws-container-lg shadow-ws-high z-ws-modal fixed top-1/2 left-1/2 flex w-full max-w-[600px] -translate-x-1/2 -translate-y-1/2 flex-col overflow-hidden before:z-ws-deep before:absolute before:inset-0 before:block before:bg-inherit before:bg-linear-to-b before:content-[""] text-left data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=open]:fade-in-0 data-[state=closed]:fade-out-0 data-[state=open]:zoom-in-(--ws-motion-scale-large) data-[state=closed]:zoom-out-(--ws-motion-scale-large) ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
+    aria-describedby="radix-:id-2:"
+    aria-labelledby="radix-:id-3:"
+    class="bg-ws-static-overlay rounded-ws-container-lg shadow-ws-high z-ws-modal fixed top-1/2 left-1/2 flex w-full max-w-[600px] -translate-x-1/2 -translate-y-1/2 flex-col overflow-hidden before:z-ws-deep before:absolute before:inset-0 before:block before:bg-inherit before:bg-linear-to-b before:content-[""] outline-hidden text-left data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=open]:fade-in-0 data-[state=closed]:fade-out-0 data-[state=open]:zoom-in-(--ws-motion-scale-large) data-[state=closed]:zoom-out-(--ws-motion-scale-large) ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
     data-slot="status-modal-content"
     data-state="open"
-    id="radix-_r_f_"
+    id="radix-:id-1:"
     role="dialog"
     style="pointer-events: auto;"
     tabindex="-1"
@@ -41,7 +41,7 @@ exports[`StatusModal snapshots > matches snapshot for default status modal 1`] =
       <h2
         class="typography-subtitle-sm text-ws-static-strong"
         data-slot="status-modal-title"
-        id="radix-_r_g_"
+        id="radix-:id-3:"
       >
         Snapshot Title
       </h2>
@@ -49,13 +49,13 @@ exports[`StatusModal snapshots > matches snapshot for default status modal 1`] =
     <div
       class="typography-body-md text-ws-static-base mt-ws-5 px-ws-11 pr-[calc(var(--spacing-ws-11)+var(--spacing-ws-12)+var(--spacing-ws-forms-sm))]"
       data-slot="status-modal-body"
-      id="radix-_r_h_"
+      id="radix-:id-2:"
     >
       Snapshot Content
     </div>
     <button
       aria-label="Close status modal"
-      class="whitespace-nowrap box-border inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default shrink-0 border typography-label-strong-sm gap-ws-2 rounded-ws-control-lg border-ws-dynamic-secondary-default shadow-ws-controls-control bg-ws-static-highlight-subtle text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:border-ws-dynamic-secondary-hover hover:text-ws-dynamic-secondary-hover active:border-ws-dynamic-secondary-pressed active:text-ws-dynamic-secondary-pressed disabled:border-ws-dynamic-secondary-disabled disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small) top-ws-11 right-ws-11 absolute size-ws-forms-sm p-0"
+      class="whitespace-nowrap box-border inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default shrink-0 border typography-label-strong-sm gap-ws-2 rounded-ws-control-lg border-ws-dynamic-secondary-default shadow-ws-controls-control bg-ws-static-highlight-subtle text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:border-ws-dynamic-secondary-hover hover:text-ws-dynamic-secondary-hover active:border-ws-dynamic-secondary-pressed active:text-ws-dynamic-secondary-pressed disabled:border-ws-dynamic-secondary-disabled disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small) top-ws-11 right-ws-11 absolute size-ws-forms-sm p-0"
       data-slot="status-modal-close"
       type="button"
     >
@@ -111,12 +111,12 @@ exports[`StatusModal snapshots > matches snapshot for error status modal 1`] = `
     style="pointer-events: auto;"
   />
   <div
-    aria-describedby="radix-_r_n_"
-    aria-labelledby="radix-_r_m_"
-    class="bg-ws-static-overlay rounded-ws-container-lg shadow-ws-high z-ws-modal fixed top-1/2 left-1/2 flex w-full max-w-[600px] -translate-x-1/2 -translate-y-1/2 flex-col overflow-hidden before:z-ws-deep before:absolute before:inset-0 before:block before:bg-inherit before:bg-linear-to-b before:content-[""] before:from-ws-semantic-negative text-left data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=open]:fade-in-0 data-[state=closed]:fade-out-0 data-[state=open]:zoom-in-(--ws-motion-scale-large) data-[state=closed]:zoom-out-(--ws-motion-scale-large) ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
+    aria-describedby="radix-:id-2:"
+    aria-labelledby="radix-:id-3:"
+    class="bg-ws-static-overlay rounded-ws-container-lg shadow-ws-high z-ws-modal fixed top-1/2 left-1/2 flex w-full max-w-[600px] -translate-x-1/2 -translate-y-1/2 flex-col overflow-hidden before:z-ws-deep before:absolute before:inset-0 before:block before:bg-inherit before:bg-linear-to-b before:content-[""] outline-hidden before:from-ws-semantic-negative text-left data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=open]:fade-in-0 data-[state=closed]:fade-out-0 data-[state=open]:zoom-in-(--ws-motion-scale-large) data-[state=closed]:zoom-out-(--ws-motion-scale-large) ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
     data-slot="status-modal-content"
     data-state="open"
-    id="radix-_r_l_"
+    id="radix-:id-1:"
     role="dialog"
     style="pointer-events: auto;"
     tabindex="-1"
@@ -141,7 +141,7 @@ exports[`StatusModal snapshots > matches snapshot for error status modal 1`] = `
       <h2
         class="typography-subtitle-sm text-ws-static-strong"
         data-slot="status-modal-title"
-        id="radix-_r_m_"
+        id="radix-:id-3:"
       >
         Error
       </h2>
@@ -149,13 +149,13 @@ exports[`StatusModal snapshots > matches snapshot for error status modal 1`] = `
     <div
       class="typography-body-md text-ws-static-base mt-ws-5 px-ws-11"
       data-slot="status-modal-body"
-      id="radix-_r_n_"
+      id="radix-:id-2:"
     >
       Error content
     </div>
     <button
       aria-label="Close status modal"
-      class="whitespace-nowrap box-border inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default shrink-0 border typography-label-strong-sm gap-ws-2 rounded-ws-control-lg border-ws-dynamic-secondary-default shadow-ws-controls-control bg-ws-static-highlight-subtle text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:border-ws-dynamic-secondary-hover hover:text-ws-dynamic-secondary-hover active:border-ws-dynamic-secondary-pressed active:text-ws-dynamic-secondary-pressed disabled:border-ws-dynamic-secondary-disabled disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small) top-ws-11 right-ws-11 absolute size-ws-forms-sm p-0"
+      class="whitespace-nowrap box-border inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default shrink-0 border typography-label-strong-sm gap-ws-2 rounded-ws-control-lg border-ws-dynamic-secondary-default shadow-ws-controls-control bg-ws-static-highlight-subtle text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:border-ws-dynamic-secondary-hover hover:text-ws-dynamic-secondary-hover active:border-ws-dynamic-secondary-pressed active:text-ws-dynamic-secondary-pressed disabled:border-ws-dynamic-secondary-disabled disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small) top-ws-11 right-ws-11 absolute size-ws-forms-sm p-0"
       data-slot="status-modal-close"
       type="button"
     >
@@ -211,12 +211,12 @@ exports[`StatusModal snapshots > matches snapshot for positive vertical status m
     style="pointer-events: auto;"
   />
   <div
-    aria-describedby="radix-_r_k_"
-    aria-labelledby="radix-_r_j_"
-    class="bg-ws-static-overlay rounded-ws-container-lg shadow-ws-high z-ws-modal fixed top-1/2 left-1/2 flex w-full max-w-[600px] -translate-x-1/2 -translate-y-1/2 flex-col overflow-hidden before:z-ws-deep before:absolute before:inset-0 before:block before:bg-inherit before:bg-linear-to-b before:content-[""] before:from-ws-semantic-positive text-center data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=open]:fade-in-0 data-[state=closed]:fade-out-0 data-[state=open]:zoom-in-(--ws-motion-scale-large) data-[state=closed]:zoom-out-(--ws-motion-scale-large) ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
+    aria-describedby="radix-:id-2:"
+    aria-labelledby="radix-:id-3:"
+    class="bg-ws-static-overlay rounded-ws-container-lg shadow-ws-high z-ws-modal fixed top-1/2 left-1/2 flex w-full max-w-[600px] -translate-x-1/2 -translate-y-1/2 flex-col overflow-hidden before:z-ws-deep before:absolute before:inset-0 before:block before:bg-inherit before:bg-linear-to-b before:content-[""] outline-hidden before:from-ws-semantic-positive text-center data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=open]:fade-in-0 data-[state=closed]:fade-out-0 data-[state=open]:zoom-in-(--ws-motion-scale-large) data-[state=closed]:zoom-out-(--ws-motion-scale-large) ease-(--ws-motion-ease-smooth-out) data-[state=open]:duration-(--ws-motion-duration-fast) data-[state=closed]:duration-(--ws-motion-duration-quick)"
     data-slot="status-modal-content"
     data-state="open"
-    id="radix-_r_i_"
+    id="radix-:id-1:"
     role="dialog"
     style="pointer-events: auto;"
     tabindex="-1"
@@ -241,7 +241,7 @@ exports[`StatusModal snapshots > matches snapshot for positive vertical status m
       <h2
         class="typography-subtitle-sm text-ws-static-strong"
         data-slot="status-modal-title"
-        id="radix-_r_j_"
+        id="radix-:id-3:"
       >
         Positive
       </h2>
@@ -249,13 +249,13 @@ exports[`StatusModal snapshots > matches snapshot for positive vertical status m
     <div
       class="typography-body-md text-ws-static-base mt-ws-5 px-ws-22"
       data-slot="status-modal-body"
-      id="radix-_r_k_"
+      id="radix-:id-2:"
     >
       Positive content
     </div>
     <button
       aria-label="Close status modal"
-      class="whitespace-nowrap box-border inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default shrink-0 border typography-label-strong-sm gap-ws-2 rounded-ws-control-lg border-ws-dynamic-secondary-default shadow-ws-controls-control bg-ws-static-highlight-subtle text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:border-ws-dynamic-secondary-hover hover:text-ws-dynamic-secondary-hover active:border-ws-dynamic-secondary-pressed active:text-ws-dynamic-secondary-pressed disabled:border-ws-dynamic-secondary-disabled disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small) top-ws-11 right-ws-11 absolute size-ws-forms-sm p-0"
+      class="whitespace-nowrap box-border inline-flex cursor-pointer items-center justify-center focus-visible:wds-focus-visible focus-visible:select-none disabled:pointer-events-none disabled:cursor-default shrink-0 border typography-label-strong-sm gap-ws-2 rounded-ws-control-lg border-ws-dynamic-secondary-default shadow-ws-controls-control bg-ws-static-highlight-subtle text-ws-dynamic-secondary-default outline-ws-dynamic-primary-strong-default hover:border-ws-dynamic-secondary-hover hover:text-ws-dynamic-secondary-hover active:border-ws-dynamic-secondary-pressed active:text-ws-dynamic-secondary-pressed disabled:border-ws-dynamic-secondary-disabled disabled:text-ws-dynamic-secondary-disabled transition-[background-color,border-color,color,box-shadow,scale,opacity] duration-(--ws-motion-duration-quick) ease-(--ws-motion-ease-out) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:duration-(--ws-motion-duration-micro) not-[[aria-haspopup]:not([aria-haspopup=false]),[role=combobox]]:active:not-disabled:not-aria-disabled:scale-(--ws-motion-scale-small) top-ws-11 right-ws-11 absolute size-ws-forms-sm p-0"
       data-slot="status-modal-close"
       type="button"
     >

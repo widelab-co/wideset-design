@@ -1,6 +1,6 @@
 {
   "name": "@wideset/docs",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "private": true,
   "description": "Wideset documentation site",
   "type": "module",
@@ -18,6 +18,7 @@
     "@astrojs/mdx": "^8.0.2",
     "@astrojs/react": "^7.0.0",
     "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource/poppins": "^5.3.0",
     "@remixicon/react": "^4.9.0",
     "@tailwindcss/vite": "^4.3.3",
     "@wideset/react": "workspace:*",
