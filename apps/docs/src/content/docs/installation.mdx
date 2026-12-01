@@ -1,13 +1,14 @@
 ---
 title: Installation
-description: Install the package, import the stylesheet, load the font.
-order: 3
+description: Install Wideset as the @wideset/react package or copy its source into your repo with the wideset CLI, add it to an app you already have, and keep it up to date.
+order: 2
 ---
 
 Install Wideset as a package when you want fixes and updates through semver. If you would
-rather copy the source into your repo and edit it, use the [CLI](/docs/cli) instead.
+rather copy the source into your repo and edit it, [copy the source](#copy-the-source) with
+the CLI.
 
-|          | Package                         | CLI                                  |
+|          | Package                         | Source                               |
 | -------- | ------------------------------- | ------------------------------------ |
 | Code     | In `node_modules`, not editable | Copied into your repo, yours to edit |
 | Updates  | Through semver                  | None; the code is yours from then on |
@@ -18,7 +19,9 @@ rather copy the source into your repo and edit it, use the [CLI](/docs/cli) inst
 - React 18 or 19 (a peer dependency: your app provides it).
 - A bundler that resolves package `exports`: Vite, Next.js, Remix, Astro all do.
 
-## 1. Install
+## Package
+
+### 1. Install
 
 ```bash
 npm install @wideset/react @remixicon/react
@@ -28,7 +31,7 @@ Components that take an icon expect a [Remix Icon](https://remixicon.com) compon
 import icons from `@remixicon/react` yourself. Radix, clsx, tailwind-merge and
 class-variance-authority are bundled; there is nothing else to install.
 
-## 2. Import the stylesheet
+### 2. Import the stylesheet
 
 Once, at your app's entry point (`main.tsx`, `app/layout.tsx`), before your own styles so your
 overrides win:
@@ -66,7 +69,7 @@ your own Tailwind config or shadcn without changing them. It has no `@plugin`: t
 [tailwindcss-animate](https://github.com/jamiebuilds/tailwindcss-animate) in your setup if you
 use them in your own code.
 
-## 3. Load the font
+### 3. Load the font
 
 The `wideset` CLI does this step for you: `npx wideset init` adds variable Inter as
 `styles/wideset-font.css` (skip it with `--no-font`). With the npm package, do it by hand.
@@ -107,7 +110,7 @@ Use a variable font. Wideset's weights come from Figma and are not round numbers
 (`font-ws-medium` is 520); a static font rounds them to its nearest cut, so 520 looks
 semibold. Both options above give you variable Inter.
 
-## 4. Use a component
+### 4. Use a component
 
 ```tsx
 import { RiArrowRightLine } from '@remixicon/react';
@@ -125,11 +128,11 @@ export function Example() {
 
 Types come from the same entry: `import type { ButtonProps } from '@wideset/react'`.
 
-## By framework
+### By framework
 
 The steps above, put together for each setup.
 
-### Vite
+#### Vite
 
 ```bash
 npm install @wideset/react @remixicon/react @fontsource-variable/inter
@@ -153,7 +156,7 @@ body {
 }
 ```
 
-### Next.js (App Router)
+#### Next.js (App Router)
 
 ```bash
 npm install @wideset/react @remixicon/react
@@ -214,8 +217,173 @@ export default function Page() {
 
 `cn` works in Server Components too; `@wideset/react/utils` exports it on its own.
 
-### Other bundlers
+#### Other bundlers
 
 React Router, Astro, Parcel and webpack resolve the package's `exports` like Vite, so the Vite
 steps apply. A bundler that does not know `'use client'` may log "Module level directives cause
 errors when bundled"; it ignores the directive, and the warning is harmless.
+
+## Copy the source
+
+Instead of installing the package you can copy a component's source into your repo. The code
+is then yours: editable, no dependency on `@wideset/react`, no registry login, and no
+automatic updates. It works in Vite and Next.js projects with TypeScript, with or without
+Tailwind.
+
+Wideset is published as a [shadcn registry](https://ui.shadcn.com/docs/registry), and the
+`wideset` CLI installs from it:
+
+```bash
+npx wideset init              # once: components.json, @/* alias, stylesheet import, Inter
+npx wideset add button select # any components; `npx wideset list` shows them all
+```
+
+`init` writes `components.json`, adds the `@/*` path alias to `tsconfig` (and, for Vite, to
+`vite.config.ts`), adds the Wideset stylesheet and imports it in `main.tsx` or `app/layout.tsx`;
+apps without Tailwind also get Tailwind's reset. A new project also gets Inter as its page font,
+in `styles/wideset-font.css`: pass `--no-font` to keep your own, or edit or remove that file
+later. A project that already has a `components.json` is left alone.
+Already using shadcn? `init` keeps your
+`components.json` and only registers the `@wideset` namespace. Files land in
+`components/ui/wideset/`, `lib/wideset/` and `hooks/wideset/`.
+
+### Add a block
+
+```bash
+npx wideset add block-calendar
+```
+
+The CLI installs the block's source files under `blocks/wideset/calendar/`, relative to your
+project's source directory. Its components and layout stylesheet go in `components/ui/wideset/`
+and `styles/`. Import the default export from `@/blocks/wideset/calendar`. Browse the
+[Blocks catalog](/blocks) to see the install command and files for each screen or panel.
+`npx wideset list` shows both catalogs and `npx wideset add --all` installs the component catalog.
+
+### Without the Wideset CLI
+
+The CLI runs the [shadcn CLI](https://ui.shadcn.com/docs/cli) underneath, and you can call shadcn
+yourself. You do not need shadcn's components, theme or `cn`, and you do not need to run
+`shadcn init`.
+
+#### 1. Create components.json
+
+A `components.json` in your project root tells the CLI where files go. Vite, sources in `src/`:
+
+```json
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "radix-nova",
+  "tsx": true,
+  "rsc": false,
+  "tailwind": {
+    "config": "",
+    "css": "src/index.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "aliases": {
+    "components": "@/components",
+    "ui": "@/components/ui",
+    "lib": "@/lib",
+    "hooks": "@/hooks",
+    "utils": "@/lib/utils"
+  }
+}
+```
+
+Next.js App Router: `"rsc": true`, `"css": "app/globals.css"`, and `@/` pointing at the project
+root (`"@/*": ["./*"]`). The `@/*` alias has to exist in `tsconfig.json` (`paths`) and, for Vite,
+in `vite.config.ts` (`resolve.alias`).
+
+**Already using shadcn?** Keep your `components.json` as it is. Wideset files land next to your shadcn components, under `components/ui/wideset/`, with their
+own `cn` in `lib/wideset/`.
+
+#### 2. Add components
+
+Names are the component names in kebab case; sub-components come with their parent. The full
+list is `/r/registry.json` on the same host.
+
+```bash
+npx shadcn@latest add @wideset/button @wideset/select
+```
+
+Files land in `components/ui/wideset/`, `lib/wideset/` and `hooks/wideset/`, with everything
+the component depends on.
+
+#### 3. Import the stylesheet
+
+Every component brings `styles/wideset.css`. Import it once at your app's entry point:
+
+```tsx
+import '@/styles/wideset.css';
+```
+
+Apps without Tailwind also add `@wideset/preflight` and import it first.
+
+Tailwind v4 apps can add `@wideset/theme` (`styles/wideset-theme.css`) next to it, so their own
+build compiles the `ws` classes for their own markup. Keep importing `wideset.css`: the theme has
+tokens and utilities only, without the two element rules components rely on (font smoothing and
+`1em` sizing for Remix icons) and without the `tailwindcss-radix` and `tailwindcss-animate`
+plugins the components' `radix-*` and `animate-*` classes need. Replace `wideset.css` with it
+only if you add those plugins and rules yourself.
+
+Load the font as described in [3. Load the font](#3-load-the-font).
+
+#### 4. Use it
+
+```tsx
+import { Button } from '@/components/ui/wideset/button/Button';
+
+export function Example() {
+  return <Button>Save</Button>;
+}
+```
+
+The registry is tested in CI against the pinned shadcn version on every change and against
+`shadcn@latest` weekly, so use `@latest`.
+
+## In an existing app
+
+A product in use cannot stop for a rewrite. Wideset moves in next to the UI you have and takes
+it over one page at a time.
+
+- **Your Tailwind and shadcn values.** Every token and token class carries `ws` (`p-ws-4`,
+  `bg-ws-dynamic-primary-default`) and none redefines a Tailwind default, so your Tailwind config
+  and shadcn theme keep their values: `p-4` is still Tailwind's 1rem, `p-ws-4` is Wideset's
+  0.375rem. The library's tests fail when a token loses its prefix or takes a Tailwind name.
+- **Your global CSS.** The stylesheet sets two element rules (font smoothing and icon sizing) and
+  no reset, and nothing has to wrap your app except `ToastProvider`, once you show toasts. An app
+  without Tailwind also imports `preflight`, Tailwind's reset, which applies to every page, so look
+  over the existing pages once.
+- **Your shadcn setup.** In a shadcn project, `npx wideset init` keeps your `components.json` and
+  only registers the `@wideset` namespace; Wideset's files land in `components/ui/wideset/` with
+  their own `cn`. CI builds a Next.js app with shadcn's Button and Wideset's on one page.
+
+A new page uses Wideset; the others keep their components until their turn. Bring your brand over
+first ([Theming](/docs/theming#re-brand)), so the new pages and the old ones share a colour and a
+font while both are live.
+
+## Updating
+
+**Package.** Every change that ships comes with a changeset, and versions and the changelog are
+generated from them: [What's new](/docs/whats-new) lists each version with its breaking changes
+first, each with the code to change. One exception to semver: a breaking change to a single
+component's API ships as a minor version, with a migration example. So pin the version, and update
+on purpose after reading What's new:
+
+```bash
+npm install --save-exact @wideset/react@latest
+```
+
+**Copied source.** The code is yours, and so is any drift. `npx wideset add button --overwrite`
+takes the registry's current version and replaces the files, your edits with them; without
+`--overwrite`, files you already have stay as they are.
+
+**Several products.** When several products share Wideset, each upgrades on its own schedule, and
+a fix that lands in one does not reach the others. Products that live for years and should stay
+alike depend on the package; the registry suits a prototype, or a product whose components have to
+change.
+
+Keep one exact version per product and check it with `npx wideset info --json`, which prints the
+mode, the version and the skills of a repository. Keep the brand in one stylesheet too, shared by
+every product and imported after Wideset's.

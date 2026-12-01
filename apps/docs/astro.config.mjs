@@ -34,9 +34,15 @@ export default defineConfig({
   markdown: {
     shikiConfig: { themes: { light: 'github-light', dark: 'github-dark' }, defaultColor: false },
   },
-  // The docs open on the Introduction. On wideset.co `/` is the landing page's and never reaches
-  // this site; the redirect serves the workers.dev origins and the previews.
-  redirects: { '/': '/docs/introduction', '/docs': '/docs/introduction' },
+  // The docs open on Quick start. On wideset.co `/` is the landing page's and never reaches this
+  // site; the redirect serves the workers.dev origins and the previews. Introduction and CLI were
+  // folded into Quick start and Installation; their old addresses still land there.
+  redirects: {
+    '/': '/docs/quick-start',
+    '/docs': '/docs/quick-start',
+    '/docs/introduction': '/docs/quick-start',
+    '/docs/cli': '/docs/installation#copy-the-source',
+  },
   vite: {
     plugins: [tailwindcss()],
     resolve: {

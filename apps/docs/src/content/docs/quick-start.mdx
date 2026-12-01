@@ -1,7 +1,7 @@
 ---
 title: Quick start
-description: Set up Wideset and build a first screen with your coding agent in four steps, from npx wideset init to a reviewed screen your team can open.
-order: 2
+description: Wideset is a React design system with a matching Figma library, built on Radix primitives, Tailwind CSS v4 and ws-prefixed design tokens. Set it up and build a first screen with your coding agent in four steps.
+order: 1
 ---
 
 import Step from '../../components/quick-start/Step.astro';
@@ -27,7 +27,7 @@ Prefer the npm package? [Installation](/docs/installation)
 <Step media="skills" title="2. Add the skills">
 
 The skills tell your agent which component fits, how components combine and how to review a
-screen. [Skills](/docs/skills) lists them.
+screen. [Working with AI](/docs/ai#skills) lists them.
 
 ```bash
 npx wideset skills
@@ -58,5 +58,15 @@ Review this screen with wideset-review
 </Step>
 
 </Steps>
+
+## How it works
+
+- **Tokens.** Every visual value is a CSS variable, and every class carries `ws` (`p-ws-4`), so
+  Wideset sits next to your own Tailwind or shadcn without changing them. See
+  [Theming](/docs/theming).
+- **Composition.** Components expose their parts instead of configuration props:
+  `<Button><Button.Icon icon={RiCheckLine} /></Button>`.
+- **Figma.** The design file is the source of truth, and the code matches it. See
+  [Tokens](/docs/tokens#from-figma).
 
 Next, put your brand on it: [Theming](/docs/theming#re-brand).

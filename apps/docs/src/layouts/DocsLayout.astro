@@ -51,7 +51,7 @@ const {
 } = Astro.props;
 const hasRail = Astro.slots.has('rail');
 const PAGES: { id: Area; label: string; href: string }[] = [
-  { id: 'docs', label: 'Docs', href: '/docs/introduction' },
+  { id: 'docs', label: 'Docs', href: '/docs/quick-start' },
   { id: 'components', label: 'Components', href: '/components' },
   { id: 'blocks', label: 'Blocks', href: '/blocks' },
   { id: 'themes', label: 'Themes', href: '/docs/themes' },
@@ -105,7 +105,7 @@ const searchItems: SearchItem[] = [
     <header class="border-ws-static-subtle bg-ws-static-foreground sticky top-0 z-30 flex h-ws-19 items-center border-b px-ws-9 sm:px-ws-14">
       {/* The app icon of the website's navbar, at 2x. */}
       <a
-        href="/docs/introduction"
+        href="/docs/quick-start"
         aria-label="Wideset — home"
         class="outline-ws-dynamic-primary-strong-default focus-visible:wds-focus-visible flex shrink-0 items-center rounded-ws-control-md"
       >

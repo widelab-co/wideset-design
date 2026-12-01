@@ -10,7 +10,7 @@ type NavSection = { label?: string; items: NavItem[] };
 
 export const GITHUB_URL = 'https://github.com/widelab-co/wideset';
 
-const DOCS_SECTIONS = ['Guide', 'AI', 'Foundations', 'Community'] as const;
+const DOCS_SECTIONS = ['Guide', 'Foundations', 'Community'] as const;
 
 export const docsNav = async (): Promise<NavSection[]> => {
   const entries = await getCollection('docs');

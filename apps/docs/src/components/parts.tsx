@@ -8,7 +8,6 @@ import {
   RiFileCopyLine,
   RiFileTextLine,
   RiGithubLine,
-  RiGraduationCapLine,
   RiLayoutGridLine,
   RiMarkdownLine,
   RiMenuLine,
@@ -478,15 +477,15 @@ const DOCS_MENU: { label: string; rows: MenuRow[] }[] = [
     label: 'Documentation',
     rows: [
       {
-        title: 'Introduction',
-        text: 'What Wideset is and how it works.',
-        href: '/docs/introduction',
+        title: 'Quick start',
+        text: 'What Wideset is, set up in four steps.',
+        href: '/docs/quick-start',
         icon: RiBookOpenLine,
       },
       {
-        title: 'Quick start',
-        text: 'Set up with your agent in four steps.',
-        href: '/docs/quick-start',
+        title: 'Installation',
+        text: 'Add the package or copy the source.',
+        href: '/docs/installation',
         icon: RiDownloadLine,
       },
       {
@@ -507,14 +506,8 @@ const DOCS_MENU: { label: string; rows: MenuRow[] }[] = [
     label: 'For agents',
     rows: [
       {
-        title: 'Skills',
-        text: 'What your coding agent learns from.',
-        href: '/docs/skills',
-        icon: RiGraduationCapLine,
-      },
-      {
         title: 'Working with AI',
-        text: 'Markdown docs, MCP and rules.',
+        text: 'Skills, Markdown docs, MCP and rules.',
         href: '/docs/ai',
         icon: RiSparkling2Line,
       },
@@ -556,7 +549,7 @@ const DocsMenu = ({ active }: { active: boolean }) => {
       <Popup.Trigger asChild>
         <a
           ref={link}
-          href="/docs/introduction"
+          href="/docs/quick-start"
           aria-current={active ? 'page' : undefined}
           onPointerEnter={(event) => event.pointerType === 'mouse' && show(true)}
           onPointerLeave={() => show(false)}

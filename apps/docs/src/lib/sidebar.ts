@@ -6,7 +6,7 @@ import { docsNav } from './nav';
 /** The sidebars: each page lists only its own rows, in the one sidebar component. */
 const WHATS_NEW = '/docs/whats-new';
 
-/** Docs: Getting started (the top rows), Guides, AI, Foundations, Community. */
+/** Docs: Getting started, Foundations, Community. */
 export const docsSidebar = async (): Promise<NavGroup[]> => {
   const docs = await docsNav();
   const rows = (label?: string) =>
@@ -16,9 +16,7 @@ export const docsSidebar = async (): Promise<NavGroup[]> => {
       .filter((item) => item.href !== WHATS_NEW)
       .map((item) => ({ title: item.title, href: item.href }));
   return [
-    { label: 'Getting started', items: rows(undefined) },
-    { label: 'Guides', items: rows('Guide') },
-    { label: 'AI', items: rows('AI') },
+    { label: 'Getting started', items: [...rows(undefined), ...rows('Guide')] },
     { label: 'Foundations', items: rows('Foundations') },
     { label: 'Community', items: rows('Community') },
   ].filter((group) => group.items.length > 0);
