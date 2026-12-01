@@ -592,16 +592,16 @@ body.docs
   pre[data-language]:not(.docs-code pre)::before {
   content: none;
 }
-/* The step and use-case cards: a grid instead of the list's markers, and their own type. Their
-   Markdown (a line, a command, a link) takes the caption's size and tone from the card; a command
-   is a code block sized to its line, with the code blocks' copy button. */
-body.docs .docs-prose .docs-card-grid {
+/* The step and use-case cards: a stack or a grid instead of the list's markers, and their own
+   type. Their Markdown (a line, a command, a link) takes the caption's size and tone from the
+   card; a command is a code block sized to its line, with the code blocks' copy button. */
+body.docs .docs-prose .docs-card-list {
   max-width: none;
   margin-top: var(--spacing-ws-9);
   padding: 0;
   list-style: none;
 }
-body.docs .docs-prose .docs-card-grid h3 {
+body.docs .docs-prose .docs-card-list h3 {
   margin-top: 0;
 }
 body.docs main .docs-prose .docs-card-body > * {

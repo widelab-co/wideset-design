@@ -18,7 +18,7 @@ const entry = blockById(block);
 if (!entry) throw new Error(`UseCase: no block "${block}" in the manifest`);
 ---
 
-<li class="docs-use-case relative flex flex-col gap-ws-9">
+<li class="docs-use-case relative flex flex-col gap-ws-11">
   <div class="aspect-[16/10] overflow-hidden rounded-ws-container-md bg-ws-static-alpha-subtle pt-ws-14 pl-ws-14">
     <div class="h-full w-[150%] overflow-hidden rounded-tl-ws-control-lg border-t border-l border-ws-static-subtle bg-ws-static-foreground">
       <BlockPreviewFrame id={entry.id} title={entry.title} client:visible />
@@ -26,7 +26,7 @@ if (!entry) throw new Error(`UseCase: no block "${block}" in the manifest`);
   </div>
   <div class="flex flex-col gap-ws-3">
     <h3>{title}</h3>
-    <div class="docs-card-body flex flex-col items-start gap-ws-7 typography-body-md text-ws-static-subtle">
+    <div class="docs-card-body flex flex-col items-start gap-ws-5 typography-body-md text-ws-static-subtle">
       <slot />
     </div>
   </div>

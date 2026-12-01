@@ -6,7 +6,7 @@ import { publicDir } from 'astro:config/server';
 import StepClip from './StepClip';
 
 /**
- * One step (inside CardGrid): its clip on a 4:3 tile (StepClip), the number and the title, then
+ * One step (inside Steps): its clip on a 38:15 frame (StepClip), the number and the title, then
  * the step's own Markdown (a line, the command, a link). The clip is
  * public/_docs/quick-start/qs-<media>-<light|dark>.mp4 with a .webp poster of the same name. The
  * tile names only the files that exist, so until they do it shows the step's number on its
@@ -35,9 +35,9 @@ const posters = Object.entries(poster)
   .join('; ');
 ---
 
-<li class="docs-step flex flex-col gap-ws-9">
+<li class="docs-step flex flex-col gap-ws-11">
   <div
-    class="docs-step-media group relative grid aspect-[4/3] place-items-center overflow-hidden rounded-ws-container-md bg-ws-static-alpha-subtle"
+    class="docs-step-media group relative grid aspect-[38/15] place-items-center overflow-hidden rounded-ws-container-md bg-ws-static-alpha-subtle"
     style={posters || undefined}
   >
     <span aria-hidden="true" class="typography-title-lg text-ws-static-subtle tabular-nums">
@@ -50,7 +50,7 @@ const posters = Object.entries(poster)
       <span class="text-ws-static-subtle tabular-nums">{number}</span>
       {name}
     </h3>
-    <div class="docs-card-body flex flex-col items-start gap-ws-7 typography-body-md text-ws-static-subtle">
+    <div class="docs-card-body flex flex-col items-start gap-ws-5 typography-body-md text-ws-static-subtle">
       <slot />
     </div>
   </div>
