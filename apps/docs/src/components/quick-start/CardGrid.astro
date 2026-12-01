@@ -1,0 +1,13 @@
+---
+/** Cards in a guide page's prose, two across from a tablet up: `ordered` for steps. */
+interface Props {
+  ordered?: boolean;
+}
+
+const { ordered = false } = Astro.props;
+const List = ordered ? 'ol' : 'ul';
+---
+
+<List role="list" class="docs-card-grid grid grid-cols-1 gap-x-ws-11 gap-y-ws-14 md:grid-cols-2">
+  <slot />
+</List>

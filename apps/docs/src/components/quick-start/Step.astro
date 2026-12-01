@@ -1,0 +1,104 @@
+---
+import { existsSync } from 'node:fs';
+
+import { publicDir } from 'astro:config/server';
+
+/**
+ * One step (inside CardGrid): its clip on a 4:3 tile, the number and the title, then the step's
+ * own Markdown (a line, the command, a link). The clip is
+ * public/_docs/quick-start/qs-<media>-<light|dark>.mp4 with a .webp poster of the same name. The
+ * tile names only the files that exist, so until they do it shows the step's number on its
+ * ground and asks the server for nothing. In the page's Markdown the title is a bold line.
+ */
+interface Props {
+  /** The clip's id in the file names. */
+  media: string;
+  /** The number, then the title: "1. Get the code". */
+  title: string;
+}
+
+const { media, title } = Astro.props;
+const [, number, name] = title.match(/^(\d+)\.\s+(.+)$/) ?? [];
+if (!number) throw new Error(`Step: start the title with its number, "1. …", not "${title}"`);
+
+const file = (theme: 'light' | 'dark', ext: 'mp4' | 'webp') => {
+  const path = `_docs/quick-start/qs-${media}-${theme}.${ext}`;
+  return existsSync(new URL(path, publicDir)) ? `/${path}` : undefined;
+};
+const clip = { light: file('light', 'mp4'), dark: file('dark', 'mp4') };
+const poster = { light: file('light', 'webp'), dark: file('dark', 'webp') };
+const posters = Object.entries(poster)
+  .filter(([, url]) => url)
+  .map(([theme, url]) => `--poster-${theme}: url(${url})`)
+  .join('; ');
+---
+
+<li class="docs-step flex flex-col gap-ws-9">
+  <div
+    class="docs-step-media relative grid aspect-[4/3] place-items-center overflow-hidden rounded-ws-container-md bg-ws-static-alpha-subtle"
+    style={posters || undefined}
+  >
+    <span aria-hidden="true" class="typography-title-lg text-ws-static-subtle tabular-nums">
+      {number}
+    </span>
+    {(clip.light || clip.dark) && (
+      <video
+        data-step-clip
+        data-light={clip.light}
+        data-dark={clip.dark}
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+        aria-hidden="true"
+        tabindex="-1"
+        class="absolute inset-0 size-full object-cover opacity-0 data-playing:opacity-100"
+      />
+    )}
+  </div>
+  <div class="flex flex-col gap-ws-3">
+    <h3 class="flex gap-ws-5">
+      <span class="text-ws-static-subtle tabular-nums">{number}</span>
+      {name}
+    </h3>
+    <div class="docs-card-body flex flex-col items-start gap-ws-7 typography-body-md text-ws-static-subtle">
+      <slot />
+    </div>
+  </div>
+</li>
+
+<script>
+  import { onAppearanceChange } from '../../lib/theme';
+
+  // A clip plays, muted and looped, only while its tile is on screen, in the page's theme, and
+  // never under reduced motion, where the poster stays. It shows once it plays, so until then
+  // the poster (or the number) holds the tile.
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const onScreen = new Set<Element>();
+  const clips = [...document.querySelectorAll<HTMLVideoElement>('video[data-step-clip]')];
+
+  const update = (video: HTMLVideoElement) => {
+    const dark = document.documentElement.classList.contains('dark');
+    const src = (dark ? video.dataset.dark : video.dataset.light) ?? '';
+    const stale = video.getAttribute('src') !== src;
+    if (stale || reduced.matches) delete video.dataset.playing;
+    if (!src || reduced.matches || !onScreen.has(video)) return video.pause();
+    if (stale) video.src = src;
+    video.play().catch(() => {});
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) onScreen.add(entry.target);
+      else onScreen.delete(entry.target);
+      update(entry.target as HTMLVideoElement);
+    }
+  });
+  for (const video of clips) {
+    video.addEventListener('playing', () => (video.dataset.playing = ''));
+    observer.observe(video);
+  }
+  reduced.addEventListener('change', () => clips.forEach(update));
+  onAppearanceChange(() => clips.forEach(update));
+</script>

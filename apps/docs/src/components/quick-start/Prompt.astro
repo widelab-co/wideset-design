@@ -1,0 +1,19 @@
+---
+/**
+ * A prompt to paste into a coding agent: the Markdown fence inside, titled where a code block
+ * names its language, with the code blocks' own copy button. In the page's Markdown the title is
+ * a bold line over the fence.
+ */
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<figure class="docs-prompt relative mt-ws-9">
+  <figcaption class="absolute top-ws-5 left-[calc(var(--spacing-ws-9)+var(--spacing-ws-1))] z-[1] typography-label-strong-sm text-ws-static-strong">
+    {title}
+  </figcaption>
+  <slot />
+</figure>
