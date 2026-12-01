@@ -1,0 +1,31 @@
+---
+title: Existing apps
+description: A product in use cannot stop for a rewrite. Wideset moves in next to the UI you have, without colliding with Tailwind or shadcn, and takes it over one page at a time.
+section: Guide
+---
+
+## What stays as it is
+
+- **Your Tailwind and shadcn values.** Every token and token class carries `ws` (`p-ws-4`,
+  `bg-ws-dynamic-primary-default`) and none redefines a Tailwind default, so your Tailwind config
+  and shadcn theme keep their values: `p-4` is still Tailwind's 1rem, `p-ws-4` is Wideset's
+  0.375rem. The library's tests fail when a token loses its prefix or takes a Tailwind name.
+- **Your global CSS.** The stylesheet sets two element rules (font smoothing and icon sizing) and
+  no reset, and nothing has to wrap your app except `ToastProvider`, once you show toasts. An app
+  without Tailwind also imports `preflight`, Tailwind's reset, which applies to every page, so look
+  over the existing pages once.
+- **Your shadcn setup.** In a shadcn project, `npx wideset init` keeps your `components.json` and
+  only registers the `@wideset` namespace; Wideset's files land in `components/ui/wideset/` with
+  their own `cn`. CI builds a Next.js app with shadcn's Button and Wideset's on one page.
+
+## Pick one mode
+
+Install Wideset as the npm package or copy its source with the CLI, and keep to one mode in the
+app. [Installation](/docs/installation) compares the two and sets up the package;
+[CLI](/docs/cli) sets up the copied source.
+
+## Move one page at a time
+
+A new page uses Wideset; the others keep their components until their turn. Bring your brand over
+first ([Theming](/docs/theming#re-brand)), so the new pages and the old ones share a colour and a
+font while both are live.

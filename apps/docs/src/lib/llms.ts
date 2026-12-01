@@ -10,7 +10,7 @@ import { componentMarkdown } from './markdown';
 export const SITE_SUMMARY =
   'Wideset is a React component library (`@wideset/react`): Radix primitives, Tailwind CSS v4 and design tokens with the `ws` prefix, documented with live examples and props. Components install as an npm package or are copied into a project from a shadcn registry.';
 
-const SECTIONS = ['Guide', 'Foundations', 'Community'] as const;
+const SECTIONS = ['Guide', 'AI', 'Foundations', 'Community'] as const;
 
 type DocsEntry = Awaited<ReturnType<typeof getCollection<'docs'>>>[number];
 

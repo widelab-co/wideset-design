@@ -1,8 +1,10 @@
 ---
 title: Theming
-description: Re-brand with tokens, switch to dark, tweak one instance, change structure.
+description: Re-brand Wideset with tokens, serve several brands from one stylesheet, switch to dark, tweak one instance and change a component's structure.
 section: Guide
 ---
+
+import { MultiThemeDemo, RebrandDemo } from '../../components/theming/BrandDemos';
 
 Everything visual in Wideset resolves from design tokens, so most customization is overriding
 CSS variables: no build step, no theme provider, just the cascade.
@@ -42,6 +44,13 @@ re-brand, go to dynamic roles to change one role and keep its dark-mode behaviou
 semantic tokens only for a single utility.
 
 #### Re-brand
+
+A brand is a stylesheet loaded after Wideset's. Components read the semantic tokens, which already
+point at the primitives, so overriding the brand ramps and the font reaches every primary button,
+progress bar, switch and focus ring, in light and dark. Status colours are not brand colours and
+stay as they are.
+
+<RebrandDemo client:load />
 
 The brand colour is two ramps of 11 steps, one per theme: light mode reads
 `--ws-colors-light-brand-*`, dark mode reads `--ws-colors-dark-brand-*`. Replace both, or dark
@@ -137,6 +146,16 @@ All of these are defined on `:root`, the dark ones included, so this one block r
 themes. Keep the step order: text and borders on brand surfaces pick lighter or darker steps
 by number, so a ramp that runs the other way loses contrast.
 
+Text on the primary stays white, so pick a 600 step with 4.5:1 contrast against white, or set
+`--ws-dynamic-text-on-primary-*` as well. [Themes](/docs/themes) builds a brand on live
+components and gives you its CSS. To have your coding agent do it, paste:
+
+```text
+Ask me for our brand colours and font. Rebrand Wideset by overriding the --ws-colors-*
+primitive ramps and --font-ws-sans described in https://wideset.co/docs/theming.md, not the
+semantic tokens, and show me the result before changing anything else.
+```
+
 #### One role
 
 To change only the primary button fill and leave the palette alone, set the dynamic role, once
@@ -167,7 +186,8 @@ Radius and spacing are tokens too:
 ### Dark mode
 
 Dark values live under a `.dark` selector. Add the class to `<html>`, or to any wrapper to theme
-only a subtree. The package ships the tokens, not a toggle; switching is yours:
+only a subtree. In React, `useTheme()` from `@wideset/react` reads and sets the class on `<html>`
+(`isDarkTheme`, `toggleTheme`, `setDarkTheme`, `setLightTheme`); without React:
 
 ```tsx
 document.documentElement.classList.toggle('dark');
@@ -181,6 +201,41 @@ Override dark values under the same selector:
   --ws-dynamic-fill-primary-hover: #ff85ab;
 }
 ```
+
+### Several brands
+
+One codebase often serves several brands (white-label clients, sub-brands, tenants), each in light
+and dark. Each brand is a re-brand under its own selector in one stylesheet, switched at runtime by
+an attribute on `<html>`. Wideset has no brand API of its own; the selector is yours.
+
+<MultiThemeDemo client:load />
+
+```css
+/* brands.css, after the Wideset stylesheet: one block per brand */
+:root[data-brand='harbor'] {
+  --ws-colors-light-brand-600: #0f766e;
+  --ws-colors-dark-brand-600: #0f766e;
+  /* …the other steps and tints of both ramps, as in a re-brand */
+}
+
+:root[data-brand='ember'] {
+  --ws-colors-light-brand-600: #c2410c;
+  --ws-colors-dark-brand-600: #c2410c;
+  --font-ws-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  /* … */
+}
+```
+
+```ts
+const root = document.documentElement;
+root.dataset.brand = 'ember'; // the tenant's brand
+root.classList.toggle('dark', true); // the viewer's mode; in React, useTheme() does this
+```
+
+Keep the brand on `<html>`. The tokens components read resolve at the root, so brand variables set
+on an inner element do not reach them; only `.dark` re-declares the tokens and works on any
+wrapper. With server rendering, write the attribute into the page (`<html data-brand="ember">`) so
+the first paint is already in the tenant's brand.
 
 ### Font
 

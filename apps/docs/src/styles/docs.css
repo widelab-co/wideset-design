@@ -577,24 +577,13 @@ html[data-tab] .docs-page-tabs:not([data-ready]) {
   }
 }
 
-/* Quick start (src/components/quick-start). A prompt is a Markdown fence titled where a code
-   block names its language; it wraps rather than scrolls. */
-body.docs .docs-prompt .docs-prose-pre {
-  margin-top: 0;
-}
-body.docs .docs-prose .docs-prompt pre {
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-}
-body.docs
-  .docs-prose
-  :is(.docs-prompt, .docs-card-body)
-  pre[data-language]:not(.docs-code pre)::before {
+/* Quick start (src/components/quick-start): the steps, a stack instead of the list's markers,
+   with their own type. A step's Markdown (a line, a command or a prompt, a link) takes the
+   caption's size and tone from the step; a command is a code block sized to its line, with the
+   code blocks' copy button and no language label. */
+body.docs .docs-prose .docs-card-body pre[data-language]:not(.docs-code pre)::before {
   content: none;
 }
-/* The step and use-case cards: a stack or a grid instead of the list's markers, and their own
-   type. Their Markdown (a line, a command, a link) takes the caption's size and tone from the
-   card; a command is a code block sized to its line, with the code blocks' copy button. */
 body.docs .docs-prose .docs-card-list {
   max-width: none;
   margin-top: var(--spacing-ws-9);
@@ -623,22 +612,8 @@ body.docs .docs-prose .docs-card-body .docs-prose-pre > div {
 body.docs .docs-prose .docs-card-body a {
   color: inherit;
 }
-body.docs .docs-prose :is(.docs-card-body a:hover, .docs-use-case:hover a) {
+body.docs .docs-prose .docs-card-body a:hover {
   color: var(--text-color-ws-static-strong);
-}
-/* A use case is one link: the block's, stretched over the card. */
-body.docs .docs-prose .docs-use-case a::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: var(--radius-ws-container-md);
-}
-body.docs .docs-prose .docs-use-case a:focus-visible {
-  outline: none;
-}
-body.docs .docs-prose .docs-use-case a:focus-visible::after {
-  outline: 2px solid var(--outline-color-ws-dynamic-primary-strong-default);
-  outline-offset: 4px;
 }
 /* A step's poster, in the page's theme, between the number and the clip. */
 .docs-step-media::before {

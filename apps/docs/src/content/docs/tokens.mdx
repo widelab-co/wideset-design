@@ -27,3 +27,26 @@ A few families have extra usage details:
 - **Motion** tokens are read by component styles, not by a class per token.
 
 <TokenReference />
+
+## From Figma
+
+Figma is the source of truth, and token values are copied from the Figma file's variables, not
+made up in code:
+
+1. The variables are exported with the css2variables Figma plugin, and the export is kept in the
+   repository as `tokens_figma.css`.
+2. Each mode is copied into its token file: the values, Light, Dark (under `.dark`) and Desktop.
+3. `pnpm prefix-tokens` adds `ws`: Figma's `--colors-light-brand-600` becomes
+   `--ws-colors-light-brand-600`.
+4. `pnpm generate-semantic-variables` writes the layer the classes read.
+5. The library's tests fail if a token has lost its prefix or taken a Tailwind name.
+
+Shadows are the exception: Figma keeps them as effect styles, not variables, so they are kept in
+step by hand. A value Figma has no token for does not go into the code; it goes back to design to
+get one.
+
+Since the names match, a designer and a developer mean the same thing by `brand-600`. Keep your
+brand's ramps in Figma on the same eleven steps per mode, and their values copy into your brand
+stylesheet one to one ([Theming](/docs/theming#re-brand)). The
+[token guide](https://github.com/widelab-co/wideset/blob/develop/packages/design-system/src/styles/tokens/README.md)
+describes the pipeline.

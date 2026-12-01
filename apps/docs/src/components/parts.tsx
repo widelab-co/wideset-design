@@ -8,6 +8,7 @@ import {
   RiFileCopyLine,
   RiFileTextLine,
   RiGithubLine,
+  RiGraduationCapLine,
   RiLayoutGridLine,
   RiMarkdownLine,
   RiMenuLine,
@@ -483,9 +484,9 @@ const DOCS_MENU: { label: string; rows: MenuRow[] }[] = [
         icon: RiBookOpenLine,
       },
       {
-        title: 'Installation',
-        text: 'Add the package or copy the source.',
-        href: '/docs/installation',
+        title: 'Quick start',
+        text: 'Set up with your agent in four steps.',
+        href: '/docs/quick-start',
         icon: RiDownloadLine,
       },
       {
@@ -506,8 +507,14 @@ const DOCS_MENU: { label: string; rows: MenuRow[] }[] = [
     label: 'For agents',
     rows: [
       {
+        title: 'Skills',
+        text: 'What your coding agent learns from.',
+        href: '/docs/skills',
+        icon: RiGraduationCapLine,
+      },
+      {
         title: 'Working with AI',
-        text: 'Specs and skills agents can read.',
+        text: 'Markdown docs, MCP and rules.',
         href: '/docs/ai',
         icon: RiSparkling2Line,
       },
@@ -664,7 +671,7 @@ export const TopNav = ({
       </a>
       <ThemeToggle />
       <a
-        href="/docs/installation"
+        href="/docs/quick-start"
         className={cn(NAV_LINK, 'hidden text-ws-static-strong hover:underline sm:block')}
       >
         Get started

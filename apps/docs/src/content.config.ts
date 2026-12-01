@@ -12,11 +12,11 @@ const docs = defineCollection({
     title: z.string(),
     description: z.string(),
     /**
-     * The collapsible group the page sits in. Without one the page is a top row of the column
-     * (Introduction, Installation, What's new), placed by `order`; inside a group pages sort
-     * alphabetically.
+     * The group the page sits in: Guide (tasks), AI (agents and assistants), Foundations,
+     * Community. Without one the page is in Getting started (Introduction, Quick start,
+     * Installation, CLI; What's new), placed by `order`; inside a group pages sort alphabetically.
      */
-    section: z.enum(['Guide', 'Foundations', 'Community']).optional(),
+    section: z.enum(['Guide', 'AI', 'Foundations', 'Community']).optional(),
     /** Position of a top row; ignored inside a group. */
     order: z.number().default(100),
   }),

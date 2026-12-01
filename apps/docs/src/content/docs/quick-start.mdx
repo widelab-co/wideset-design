@@ -1,62 +1,33 @@
 ---
 title: Quick start
-description: From an empty folder to a shared prototype in four steps, with your coding agent doing most of the typing.
+description: Set up Wideset and build a first screen with your coding agent in four steps, from npx wideset init to a reviewed screen your team can open.
 order: 2
 ---
 
-import CardGrid from '../../components/quick-start/CardGrid.astro';
-import Prompt from '../../components/quick-start/Prompt.astro';
 import Step from '../../components/quick-start/Step.astro';
 import Steps from '../../components/quick-start/Steps.astro';
-import UseCase from '../../components/quick-start/UseCase.astro';
 
-## Quick start with AI
-
-Paste these prompts into your coding agent, in order.
-
-<Prompt title="Set up Wideset">
-
-```text
-Set up the Wideset design system in this project. If the folder is empty, create a React app with Vite and TypeScript first. Run `npx wideset init`, then `npx wideset skills`. Read AGENTS.wideset.md and the skills it installed before you write any UI. Use Wideset components and ws- tokens only, never Tailwind's default scale or raw colours.
-```
-
-</Prompt>
-
-<Prompt title="Build your first screen">
-
-```text
-Build a [screen] for this app with Wideset. Start from the closest block in https://wideset.co/blocks.md: read its code at https://wideset.co/blocks/[id].md, keep its AppShell and replace the content. Follow the wideset-build and wideset-craft skills, then review the screen with wideset-review and show me the result.
-```
-
-</Prompt>
-
-<Prompt title="Give it your brand">
-
-```text
-Ask me for our brand colours and font. Rebrand Wideset by overriding the --ws-colors-* primitive ramps and --font-ws-sans described in https://wideset.co/docs/theming.md, not the semantic tokens, and show me the result before changing anything else.
-```
-
-</Prompt>
-
-## Four steps
+Steps 1 and 2 are commands; steps 3 and 4 are what you ask your agent.
 
 <Steps>
 
 <Step media="install" title="1. Get the code">
 
-Add Wideset to a React app; in an empty folder, create one with Vite and TypeScript first. The CLI writes the config, the stylesheet and the font, and copies the components you ask for.
+Add Wideset to a React app; in an empty folder, create one first with `npm create vite@latest`.
+The CLI writes the config, the stylesheet and the font.
 
 ```bash
 npx wideset init
 ```
 
-Prefer npm? [Installation](/docs/installation)
+Prefer the npm package? [Installation](/docs/installation)
 
 </Step>
 
 <Step media="skills" title="2. Add the skills">
 
-Teach your coding agent which component fits, how components combine and how to review a screen.
+The skills tell your agent which component fits, how components combine and how to review a
+screen. [Skills](/docs/skills) lists them.
 
 ```bash
 npx wideset skills
@@ -66,19 +37,19 @@ npx wideset skills
 
 <Step media="build" title="3. Build from a block">
 
-Ask your agent for a screen. It starts from the closest block and composes the rest from Wideset components.
+Ask for a screen. The agent starts from the closest [block](/blocks) and composes the rest from
+Wideset components.
 
-```bash
-npx wideset add block-billing
+```text
+Build a billing page for our app
 ```
-
-Whole screens to start from: [Blocks](/blocks)
 
 </Step>
 
 <Step media="share" title="4. Review and share">
 
-The review skill checks the screen against the rules. Run it, then share a preview link with your team.
+The review skill checks the screen against the rules and lists fixes. Then share a preview link
+with your team.
 
 ```text
 Review this screen with wideset-review
@@ -88,50 +59,4 @@ Review this screen with wideset-review
 
 </Steps>
 
-## What you can build
-
-<CardGrid>
-
-<UseCase block="agent-code" title="AI products">
-
-Agent workspaces with transcripts, steps and approvals.
-
-[Agent code block](/blocks/agent-code)
-
-</UseCase>
-
-<UseCase block="finance-dashboard" title="Internal tools and dashboards">
-
-Key figures, charts and the tables behind them.
-
-[Finance dashboard block](/blocks/finance-dashboard)
-
-</UseCase>
-
-<UseCase block="billing" title="SaaS billing and settings">
-
-Plans, usage against limits, payment and invoices.
-
-[Billing block](/blocks/billing)
-
-</UseCase>
-
-<UseCase block="calendar" title="Scheduling and booking">
-
-A month of events, with views and filters.
-
-[Calendar block](/blocks/calendar)
-
-</UseCase>
-
-</CardGrid>
-
-## Next steps
-
-- [Installation](/docs/installation)
-- [CLI](/docs/cli)
-- [Working with AI](/docs/ai)
-- [Theming](/docs/theming)
-- [Blocks](/blocks)
-- [Components](/components)
-- [Common use cases](/docs/use-cases)
+Next, put your brand on it: [Theming](/docs/theming#re-brand).
