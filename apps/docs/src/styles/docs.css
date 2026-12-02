@@ -576,3 +576,52 @@ html[data-tab] .docs-page-tabs:not([data-ready]) {
     opacity: 1;
   }
 }
+
+/* Quick start (src/components/quick-start): the steps, a stack instead of the list's markers,
+   with their own type. A step's Markdown (a line, a command or a prompt, a link) takes the
+   caption's size and tone from the step; a command is a code block sized to its line, with the
+   code blocks' copy button and no language label. */
+body.docs .docs-prose .docs-card-body pre[data-language]:not(.docs-code pre)::before {
+  content: none;
+}
+body.docs .docs-prose .docs-card-list {
+  max-width: none;
+  margin-top: var(--spacing-ws-9);
+  padding: 0;
+  list-style: none;
+}
+body.docs .docs-prose .docs-card-list h3 {
+  margin-top: 0;
+}
+body.docs main .docs-prose .docs-card-body > * {
+  max-width: 100%;
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+body.docs .docs-prose .docs-card-body pre:not(.docs-code pre) {
+  padding: var(--spacing-ws-4) var(--spacing-ws-16) var(--spacing-ws-4) var(--spacing-ws-7);
+  white-space: pre-wrap;
+}
+/* ProseCopy's button, centred on the line as on the shell prompts. */
+body.docs .docs-prose .docs-card-body .docs-prose-pre > div {
+  display: flex;
+  top: 50%;
+  translate: 0 -50%;
+}
+body.docs .docs-prose .docs-card-body a {
+  color: inherit;
+}
+body.docs .docs-prose .docs-card-body a:hover {
+  color: var(--text-color-ws-static-strong);
+}
+/* A step's poster, in the page's theme, between the number and the clip. */
+.docs-step-media::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--poster-light) center / cover no-repeat;
+}
+.dark .docs-step-media::before {
+  background-image: var(--poster-dark);
+}

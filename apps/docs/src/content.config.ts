@@ -4,7 +4,7 @@ import { defineCollection } from 'astro:content';
 
 /**
  * Written pages. One MDX file per page under src/content/docs; the file name is the URL
- * segment (`introduction.mdx` → /docs/introduction).
+ * segment (`quick-start.mdx` → /docs/quick-start).
  */
 const docs = defineCollection({
   loader: glob({ pattern: '**/*.mdx', base: './src/content/docs' }),
@@ -13,7 +13,7 @@ const docs = defineCollection({
     description: z.string(),
     /**
      * The collapsible group the page sits in. Without one the page is a top row of the column
-     * (Introduction, Installation, What's new), placed by `order`; inside a group pages sort
+     * (Quick start, Installation, Theming, Working with AI, What's new), placed by `order`; inside a group pages sort
      * alphabetically.
      */
     section: z.enum(['Guide', 'Foundations', 'Community']).optional(),

@@ -1,0 +1,57 @@
+---
+import { existsSync } from 'node:fs';
+
+import { publicDir } from 'astro:config/server';
+
+import StepClip from './StepClip';
+
+/**
+ * One step (inside Steps): its clip on a 38:15 frame (StepClip), the number and the title, then
+ * the step's own Markdown (a line, the command, a link). The clip is
+ * public/_docs/quick-start/qs-<media>-<light|dark>.mp4 with a .webp poster of the same name. The
+ * tile names only the files that exist, so until they do it shows the step's number on its
+ * ground and asks the server for nothing. In the page's Markdown the title is a bold line.
+ */
+interface Props {
+  /** The clip's id in the file names. */
+  media: string;
+  /** The number, then the title: "1. Get the code". */
+  title: string;
+}
+
+const { media, title } = Astro.props;
+const [, number, name] = title.match(/^(\d+)\.\s+(.+)$/) ?? [];
+if (!number) throw new Error(`Step: start the title with its number, "1. …", not "${title}"`);
+
+const file = (theme: 'light' | 'dark', ext: 'mp4' | 'webp') => {
+  const path = `_docs/quick-start/qs-${media}-${theme}.${ext}`;
+  return existsSync(new URL(path, publicDir)) ? `/${path}` : undefined;
+};
+const clip = { light: file('light', 'mp4'), dark: file('dark', 'mp4') };
+const poster = { light: file('light', 'webp'), dark: file('dark', 'webp') };
+const posters = Object.entries(poster)
+  .filter(([, url]) => url)
+  .map(([theme, url]) => `--poster-${theme}: url(${url})`)
+  .join('; ');
+---
+
+<li class="docs-step flex flex-col gap-ws-11">
+  <div
+    class="docs-step-media group relative grid aspect-[38/15] place-items-center overflow-hidden rounded-ws-container-md bg-ws-static-alpha-subtle"
+    style={posters || undefined}
+  >
+    <span aria-hidden="true" class="typography-title-lg text-ws-static-subtle tabular-nums">
+      {number}
+    </span>
+    {(clip.light || clip.dark) && <StepClip light={clip.light} dark={clip.dark} client:visible />}
+  </div>
+  <div class="flex flex-col gap-ws-3">
+    <h3 class="flex gap-ws-5">
+      <span class="text-ws-static-subtle tabular-nums">{number}</span>
+      {name}
+    </h3>
+    <div class="docs-card-body flex flex-col items-start gap-ws-5 typography-body-md text-ws-static-subtle">
+      <slot />
+    </div>
+  </div>
+</li>

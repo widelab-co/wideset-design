@@ -1,0 +1,27 @@
+---
+title: Accessibility
+description: What Wideset handles for you (Radix roles and keyboard support, required labels on icon buttons, visible focus, reduced motion) and what you still test yourself.
+section: Foundations
+---
+
+Accessibility audits find the same faults in product after product: menus the keyboard cannot
+reach, icon buttons without a name, focus that disappears. Wideset starts from the accessible
+version:
+
+- **Radix underneath.** Dialogs, menus, selects, popovers, tabs, tooltips, sliders, switches,
+  checkboxes and radio groups are built on Radix primitives, with their roles, keyboard support and
+  focus management.
+- **Names you cannot forget.** `IconButton` does not type-check without `aria-label` or
+  `aria-labelledby`.
+- **Visible focus.** Controls show a focus ring on keyboard focus, in the brand's colour.
+- **Reduced motion.** Under `prefers-reduced-motion`, durations drop to a millisecond and nothing
+  scales. See [Motion](/docs/motion).
+- **Notes per component.** Where it matters, a component page has an Accessibility section: what
+  the component announces, its keys and what you still add, as on
+  [Tabs](/components/tabs#accessibility).
+
+## What you still test
+
+The library's lint runs the `jsx-a11y` rules, and its Storybook has an accessibility panel (axe) on
+every story. There is no automated accessibility test and no conformance report (VPAT) yet, so test
+your own screens as you would any product.

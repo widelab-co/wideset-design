@@ -477,9 +477,9 @@ const DOCS_MENU: { label: string; rows: MenuRow[] }[] = [
     label: 'Documentation',
     rows: [
       {
-        title: 'Introduction',
-        text: 'What Wideset is and how it works.',
-        href: '/docs/introduction',
+        title: 'Quick start',
+        text: 'What Wideset is, set up in four steps.',
+        href: '/docs/quick-start',
         icon: RiBookOpenLine,
       },
       {
@@ -507,7 +507,7 @@ const DOCS_MENU: { label: string; rows: MenuRow[] }[] = [
     rows: [
       {
         title: 'Working with AI',
-        text: 'Specs and skills agents can read.',
+        text: 'Skills, Markdown docs, MCP and rules.',
         href: '/docs/ai',
         icon: RiSparkling2Line,
       },
@@ -549,7 +549,7 @@ const DocsMenu = ({ active }: { active: boolean }) => {
       <Popup.Trigger asChild>
         <a
           ref={link}
-          href="/docs/introduction"
+          href="/docs/quick-start"
           aria-current={active ? 'page' : undefined}
           onPointerEnter={(event) => event.pointerType === 'mouse' && show(true)}
           onPointerLeave={() => show(false)}
@@ -664,7 +664,7 @@ export const TopNav = ({
       </a>
       <ThemeToggle />
       <a
-        href="/docs/installation"
+        href="/docs/quick-start"
         className={cn(NAV_LINK, 'hidden text-ws-static-strong hover:underline sm:block')}
       >
         Get started

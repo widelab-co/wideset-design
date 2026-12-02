@@ -1,0 +1,73 @@
+---
+title: Quick start
+description: Wideset is a React design system with a matching Figma library, built on Radix primitives, Tailwind CSS v4 and ws-prefixed design tokens. Set it up and build a first screen with your coding agent in four steps.
+order: 1
+---
+
+import Step from '../../components/quick-start/Step.astro';
+import Steps from '../../components/quick-start/Steps.astro';
+
+Steps 1 and 2 are commands; steps 3 and 4 are what you ask your agent.
+
+<Steps>
+
+<Step media="install" title="1. Get the code">
+
+Add Wideset to a React app with TypeScript; in an empty folder, create one first with
+`npm create vite@latest my-app -- --template react-ts`, then `cd my-app`. The CLI writes the
+config, the stylesheet and the font.
+
+```bash
+npx wideset init
+```
+
+Prefer the npm package? [Installation](/docs/installation)
+
+</Step>
+
+<Step media="skills" title="2. Add the skills">
+
+The skills tell your agent which component fits, how components combine and how to review a
+screen. [Working with AI](/docs/ai#skills) lists them.
+
+```bash
+npx wideset skills
+```
+
+</Step>
+
+<Step media="build" title="3. Build from a block">
+
+Ask for a screen. The agent starts from the closest [block](/blocks) and composes the rest from
+Wideset components.
+
+```text
+Build a billing page for our app
+```
+
+</Step>
+
+<Step media="share" title="4. Review and share">
+
+The review skill checks the screen against the rules and lists fixes. Then share a preview link
+with your team.
+
+```text
+Review this screen with wideset-review
+```
+
+</Step>
+
+</Steps>
+
+## How it works
+
+- **Tokens.** Every visual value is a CSS variable, and every class carries `ws` (`p-ws-4`), so
+  Wideset sits next to your own Tailwind or shadcn without changing them. See
+  [Theming](/docs/theming).
+- **Composition.** Components expose their parts instead of configuration props:
+  `<Button><Button.Icon icon={RiCheckLine} /></Button>`.
+- **Figma.** The design file is the source of truth, and the code matches it. See
+  [Tokens](/docs/tokens#from-figma).
+
+Next, put your brand on it: [Theming](/docs/theming#re-brand).
